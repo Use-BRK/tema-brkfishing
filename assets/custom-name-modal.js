@@ -186,7 +186,7 @@ class CustomNameModal extends HTMLElement {
     this.state.mode = mode === "company" ? "company" : "name";
     this.state.modeLabel = this.state.mode === "company" ? "Nome da empresa" : "Nome";
     this.querySelectorAll("[data-mode]").forEach((b) => b.classList.toggle("active", b.dataset.mode === this.state.mode));
-    if (this.nameLabel) this.nameLabel.textContent = this.state.mode === "company" ? "Nome da empresa:" : "Nome:";
+    if (this.nameLabel) this.nameLabel.textContent = this.state.mode === "company" ? "Nome da empresa" : "Nome";
     if (this.nameInput) {
       this.nameInput.setAttribute("placeholder", this.state.mode === "company" ? "Nome da empresa (Enter = nova linha)" : "Digite o nome");
       this.nameInput.rows = this.state.mode === "company" ? 2 : 1;
@@ -301,6 +301,9 @@ class CustomNameModal extends HTMLElement {
     this.hidden = false;
     document.documentElement.style.overflow = "hidden";
     this.ensureFontThenDraw();
+    // foco no diálogo (leitores de tela e teclado), sem abrir o teclado virtual no celular
+    const dialog = this.querySelector(".cnm__dialog");
+    if (dialog) dialog.focus({ preventScroll: true });
   }
 
   /* Modo carrinho: abre para uma linha do minicart (dados do link .cnm-cart-open-js). */
