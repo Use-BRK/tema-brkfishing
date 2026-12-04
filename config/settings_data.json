@@ -41,7 +41,7 @@
     "show_compare": false,
     "show_add_cart": true,
     "show_variant": true,
-    "show_quantity_input": true,
+    "show_quantity_input": false,
     "product_alignment": "center",
     "product_size": 13,
     "product_truncation_title": "2",

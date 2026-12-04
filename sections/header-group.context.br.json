@@ -136,6 +136,9 @@
         "sale": "LANÇAMENTO",
         "label_color_sale": "#14854e",
         "label_background_sale": "#ffed00",
+        "popular": "NOVO",
+        "label_color_popular": "#0d1b2a",
+        "label_background_popular": "#ffb547",
         "menu_tab": "unset",
         "collection_list": [],
         "show_wishlist_icon": false,
@@ -143,6 +146,16 @@
         "padding_bottom": 15
       },
       "blocks": {
+        "menu_promotion_verao2027": {
+          "type": "menu_promotion",
+          "name": "Verão 2027",
+          "disabled": false,
+          "settings": {
+            "text": "☀️ Verão 2027",
+            "open-link-newtab": false,
+            "item_label": "popular"
+          }
+        },
         "menu_promotion_NkqYkU": {
           "type": "menu_promotion",
           "name": "LANÇAMENTOS",
@@ -297,6 +310,7 @@
         }
       },
       "block_order": [
+        "menu_promotion_verao2027",
         "menu_promotion_NkqYkU",
         "menu_promotion_R3WXi",
         "menu_promotion_rNtdL",

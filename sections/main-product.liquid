@@ -465,6 +465,8 @@
                     assign fc_keys = 'uv,capuz' | split: ','
                   when 'CM', 'CI', 'BP'
                     assign fc_keys = 'uv,ziper' | split: ','
+                  when 'RAGLAN'
+                    assign fc_keys = 'uv,segunda_pele' | split: ','
                   else
                     assign fc_keys = 'uv' | split: ','
                 endcase
@@ -2301,7 +2303,7 @@
       "settings": [
         {
           "type": "paragraph",
-          "content": "Arraste os cards na lista de blocos para mudar a ordem; cards seguidos formam um carrossel. Cada tipo só aparece nas camisas do grupo de SKU dele: UV50+ → todas; Gola com zíper → CAX, C0, CM, CI e BP; Capuz → FUSION, HYB e CCPBR; Bandana → FUSION; Luva → FUSION, HYB e CAX. Sem imagem escolhida, UV50+ e luva usam a imagem padrão do tema. No texto, use Enter para quebrar a linha: o card se ajusta à linha mais longa."
+          "content": "Arraste os cards na lista de blocos para mudar a ordem; cards seguidos formam um carrossel. Cada tipo só aparece nas camisas do grupo de SKU dele: UV50+ → todas; Gola com zíper → CAX, C0, CM, CI e BP; Capuz → FUSION, HYB e CCPBR; Bandana → FUSION; Luva → FUSION, HYB e CAX; Segunda pele → RAGLAN. Sem imagem escolhida, UV50+ e luva usam a imagem padrão do tema. No texto, use Enter para quebrar a linha: o card se ajusta à linha mais longa."
         },
         {
           "type": "select",
@@ -2312,7 +2314,8 @@
             { "value": "ziper", "label": "Gola com zíper (CAX, C0, CM, CI e BP)" },
             { "value": "capuz", "label": "Capuz (FUSION, HYB e CCPBR)" },
             { "value": "bandana", "label": "Bandana (FUSION)" },
-            { "value": "luva", "label": "Luva (FUSION, HYB e CAX)" }
+            { "value": "luva", "label": "Luva (FUSION, HYB e CAX)" },
+            { "value": "segunda_pele", "label": "Segunda pele (RAGLAN)" }
           ],
           "default": "uv"
         },
