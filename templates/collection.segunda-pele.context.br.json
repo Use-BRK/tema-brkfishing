@@ -12,5 +12,17 @@
     "market": "br"
   },
   "parent": "collection.segunda-pele.json",
-  "sections": {}
+  "sections": {
+    "sp_hero": {
+      "settings": {
+        "image": "shopify://shop_images/bannerveraocat.png",
+        "eyebrow": "",
+        "title": "",
+        "text": "",
+        "overlay_mobile": 0,
+        "overlay": 0
+      },
+      "blocks": {}
+    }
+  }
 }
