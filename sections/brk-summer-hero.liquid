@@ -1,11 +1,24 @@
 {%- comment -%}
   BRK Verão — banner (usado como faixa compacta na coleção segunda pele). Vídeo ou imagem (desktop/mobile); sem mídia mostra um fundo azul.
+  Na página de coleção, os metafields brk.collection_banner_desktop / brk.collection_banner_mobile têm prioridade
+  sobre a mídia da seção: a altura acompanha a proporção da imagem (sem corte), como no tema BRK Agro.
 {%- endcomment -%}
 {%- liquid
   assign s = section.settings
   assign has_media = false
   if s.video != blank or s.image != blank
     assign has_media = true
+  endif
+
+  assign banner = nil
+  assign banner_mb = nil
+  if collection != blank
+    assign banner_desktop = collection.metafields.brk.collection_banner_desktop.value
+    assign banner_mobile = collection.metafields.brk.collection_banner_mobile.value
+    assign banner = banner_desktop | default: banner_mobile
+    if banner_desktop != blank and banner_mobile != blank
+      assign banner_mb = banner_mobile
+    endif
   endif
 -%}
 <style>
@@ -19,6 +32,7 @@
   }
   @media (min-width: 750px) { #brk-sh-{{ section.id }} { min-height: {{ s.height_desktop }}svh; } }
   #brk-sh-{{ section.id }} .sh__media { position: absolute; inset: 0; z-index: 0; }
+  #brk-sh-{{ section.id }} .sh__media picture,
   #brk-sh-{{ section.id }} .sh__media img,
   #brk-sh-{{ section.id }} .sh__media video { width: 100%; height: 100%; object-fit: cover; display: block; }
   #brk-sh-{{ section.id }} .sh__media--mobile { display: none; }
@@ -138,10 +152,45 @@
     #brk-sh-{{ section.id }} .sh__title { font-size: 30px; }
   }
   {%- endif -%}
+  /* "Escurecer" em 0% desliga o degradê, inclusive o fixo da faixa compacta */
+  {%- if s.overlay == 0 -%}
+  @media (min-width: 750px) { #brk-sh-{{ section.id }} .sh__shade { display: none; } }
+  {%- endif -%}
+  {%- if s.overlay_mobile == 0 -%}
+  @media (max-width: 749px) { #brk-sh-{{ section.id }} .sh__shade { display: none; } }
+  {%- endif -%}
+  {%- if banner != blank -%}
+  /* banner da coleção (metafield): arte pronta, altura na proporção da imagem e sem degradê */
+  #brk-sh-{{ section.id }} { min-height: 0; height: auto; aspect-ratio: {{ banner.aspect_ratio }}; align-items: stretch; }
+  #brk-sh-{{ section.id }} .sh__media img { object-position: 50% 50%; }
+  #brk-sh-{{ section.id }} .sh__shade { display: none; }
+  @media (max-width: 749px) {
+    #brk-sh-{{ section.id }} { height: auto; aspect-ratio: {{ banner_mb.aspect_ratio | default: banner.aspect_ratio }}; }
+    #brk-sh-{{ section.id }} .sh__media img { object-position: 50% 50%; }
+  }
+  {%- endif -%}
 </style>
 
 <section id="brk-sh-{{ section.id }}" class="brk-summer-hero">
-  {%- if s.video != blank -%}
+  {%- if banner != blank -%}
+    {%- assign banner_alt = banner.alt | default: collection.title | escape -%}
+    <div class="sh__media">
+      {%- if banner_mb != blank -%}
+        <picture>
+          <source
+            media="(max-width: 749px)"
+            srcset="{{ banner_mb | image_url: width: 600 }} 600w, {{ banner_mb | image_url: width: 900 }} 900w, {{ banner_mb | image_url: width: 1200 }} 1200w"
+            sizes="100vw"
+            width="{{ banner_mb.width }}"
+            height="{{ banner_mb.height }}"
+          >
+          {{ banner | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1920, 2400', alt: banner_alt }}
+        </picture>
+      {%- else -%}
+        {{ banner | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 1920, 2400', alt: banner_alt }}
+      {%- endif -%}
+    </div>
+  {%- elsif s.video != blank -%}
     <div class="sh__media">
       {{ s.video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, image_size: '1920x' }}
     </div>
@@ -190,7 +239,7 @@
   "settings": [
     { "type": "header", "content": "Mídia" },
     { "type": "video", "id": "video", "label": "Vídeo (tem prioridade)", "info": "Roda mudo e em loop. Sem vídeo, usa a imagem." },
-    { "type": "image_picker", "id": "image", "label": "Imagem desktop", "info": "Ideal: 2400x1350. Sem mídia, aparece um fundo azul." },
+    { "type": "image_picker", "id": "image", "label": "Imagem desktop", "info": "Ideal: 2400x1350. Sem mídia, aparece um fundo azul. Na coleção, os metafields brk.collection_banner_desktop e brk.collection_banner_mobile têm prioridade sobre a mídia da seção." },
     { "type": "image_picker", "id": "image_mobile", "label": "Imagem mobile", "info": "Ideal: 1080x1600 (retrato)." },
     { "type": "range", "id": "overlay", "label": "Escurecer (desktop)", "min": 0, "max": 90, "step": 5, "unit": "%", "default": 55 },
     { "type": "range", "id": "overlay_mobile", "label": "Escurecer embaixo (mobile)", "min": 0, "max": 95, "step": 5, "unit": "%", "default": 80 },
