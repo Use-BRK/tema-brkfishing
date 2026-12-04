@@ -160,13 +160,16 @@
   @media (max-width: 749px) { #brk-sh-{{ section.id }} .sh__shade { display: none; } }
   {%- endif -%}
   {%- if banner != blank -%}
-  /* banner da coleção (metafield): arte pronta, altura na proporção da imagem e sem degradê */
-  #brk-sh-{{ section.id }} { min-height: 0; height: auto; aspect-ratio: {{ banner.aspect_ratio }}; align-items: stretch; }
-  #brk-sh-{{ section.id }} .sh__media img { object-position: 50% 50%; }
+  /* banner da coleção (metafield): arte pronta, exibida inteira (sem corte) e sem degradê.
+     A imagem fica no fluxo da página e define a altura da faixa; o texto da seção, se houver, vai por cima. */
+  #brk-sh-{{ section.id }} { display: block; min-height: 0; height: auto; }
+  #brk-sh-{{ section.id }} .sh__media { position: relative; inset: auto; }
+  #brk-sh-{{ section.id }} .sh__media picture,
+  #brk-sh-{{ section.id }} .sh__media img { position: static; width: 100%; height: auto; object-fit: contain; transform: none; }
+  #brk-sh-{{ section.id }} .sh__inner { position: absolute; inset: 0; }
   #brk-sh-{{ section.id }} .sh__shade { display: none; }
   @media (max-width: 749px) {
-    #brk-sh-{{ section.id }} { height: auto; aspect-ratio: {{ banner_mb.aspect_ratio | default: banner.aspect_ratio }}; }
-    #brk-sh-{{ section.id }} .sh__media img { object-position: 50% 50%; }
+    #brk-sh-{{ section.id }} { height: auto; }
   }
   {%- endif -%}
 </style>
