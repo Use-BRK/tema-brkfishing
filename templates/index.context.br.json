@@ -15,49 +15,11 @@
   "sections": {
     "brk_collection_cards": {
       "type": "brk-collection-cards",
-      "disabled": true,
-      "settings": {
-        "paragraph-47f4cd3ffa16f7b3b00c765ca55838a5": null,
-        "anchor": "black",
-        "eyebrow": "Black November",
-        "title": "2ª peça com <em>[percent] OFF</em>",
-        "subtitle": "Escolha a categoria e monte o seu par.",
-        "chips": "",
-        "head_style": "simple",
-        "default_tag": "",
-        "cta": "Ver coleção",
-        "link_sort": "best-selling",
-        "note": "Válido apenas para peças da mesma categoria.",
-        "header-76f13210536890fa88b6eb9058a9f990": null,
-        "layout": "carousel",
-        "columns_mobile": "2",
-        "height_mobile_grid": 34,
-        "columns_desktop": 4,
-        "mobile_card_width": 80,
-        "full_width": true,
-        "height_desktop": 64,
-        "height_mobile": 52,
-        "radius": 0,
-        "gap": 4,
-        "header-13784ac6ecf4b0fa6e54a744ba673a78": null,
-        "fill_image": null,
-        "fill_link": "",
-        "fill_bg": "#111214",
-        "header-e95d4692cabbe28d27e2ea91a5ab7a84": null,
-        "bg_color": "#ffffff",
-        "text_color": "#111214",
-        "accent_color": "#111214",
-        "cream_color": "#f6cb27",
-        "padding_top": 48,
-        "padding_bottom": 48
-      },
       "blocks": {
         "card_camisas_master": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "camisas-master",
-            "image": null,
             "photo_product": "camisa-agro-feminina-brk-brasil-com-protecao-solar-uv50",
             "photo_index": 1,
             "zoom": 100,
@@ -70,10 +32,8 @@
         },
         "card_camisas_armorx": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "fusion-filtradas-por-mais-recente-copy",
-            "image": null,
             "photo_product": "camisa-armorx-brk-mata-fechada-com-luva-e-protecao-uv50",
             "photo_index": 1,
             "zoom": 100,
@@ -86,10 +46,8 @@
         },
         "card_camisas_hybrid": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "camisas-hybrid",
-            "image": null,
             "photo_product": "camisa-de-pesca-feminina-brk-com-luva-e-capuz-hybrid-mapa-brasil-com-protecao-solar-uv50",
             "photo_index": 1,
             "zoom": 100,
@@ -102,10 +60,8 @@
         },
         "card_camisas_fusionx": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "fusion-filtradas-por-mais-recente",
-            "image": null,
             "photo_product": "camisa-fusionx-brasil-azul-com-protecao-uv50",
             "photo_index": 1,
             "zoom": 100,
@@ -118,10 +74,8 @@
         },
         "card_bones": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "bones-de-pesca-vestuario-e-acessorios",
-            "image": null,
             "photo_product": "bone-brk-fishing-lures-hooked-laranja",
             "photo_index": 2,
             "zoom": 100,
@@ -134,10 +88,8 @@
         },
         "card_oculos": {
           "type": "collection_card",
-          "disabled": false,
           "settings": {
             "collection": "oculos-de-sol",
-            "image": null,
             "photo_product": "oculos-de-sol-polarizado-aviador-black",
             "photo_index": 2,
             "zoom": 100,
@@ -156,56 +108,44 @@
         "card_camisas_fusionx",
         "card_bones",
         "card_oculos"
-      ]
+      ],
+      "disabled": true,
+      "settings": {
+        "anchor": "black",
+        "eyebrow": "Black November",
+        "title": "2ª peça com <em>[percent] OFF</em>",
+        "subtitle": "Escolha a categoria e monte o seu par.",
+        "chips": "",
+        "head_style": "simple",
+        "default_tag": "",
+        "cta": "Ver coleção",
+        "link_sort": "best-selling",
+        "note": "Válido apenas para peças da mesma categoria.",
+        "layout": "carousel",
+        "columns_mobile": "2",
+        "height_mobile_grid": 34,
+        "columns_desktop": 4,
+        "mobile_card_width": 80,
+        "full_width": true,
+        "height_desktop": 64,
+        "height_mobile": 52,
+        "radius": 0,
+        "gap": 4,
+        "fill_link": "",
+        "fill_bg": "#111214",
+        "bg_color": "#ffffff",
+        "text_color": "#111214",
+        "accent_color": "#111214",
+        "cream_color": "#f6cb27",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     },
     "collection_tab_LtRtt": {
       "type": "collection-tab",
-      "disabled": false,
-      "settings": {
-        "section_width": "stretch_width",
-        "color_scheme": "",
-        "header-5027253922fd2218e2bc655963fe7ddd": null,
-        "heading": "Linhas BRK",
-        "description": "",
-        "show_view_all_button": true,
-        "header_size": "small",
-        "header_alignment": "center",
-        "header-4cdb563632fdbfca6ee452c3ccbfdbc6": null,
-        "tab_header_style": "horizontal",
-        "horizontal_tab_style": "fill",
-        "tab_button_custom_size": false,
-        "tab_button_font_size": 20,
-        "tab_button_font_size_mobile": 15,
-        "tab_button_padding_y": 10,
-        "tab_button_padding_x": 20,
-        "tab_header_postion": "default",
-        "display_mode": "carousel",
-        "items_to_show": 24,
-        "items_per_row": 5,
-        "column_gap": 15,
-        "header-1dcd6d73b1b40f539d25f3347cad4113": null,
-        "show_arrow": true,
-        "carousel_pagination": "show_dots",
-        "infinite": false,
-        "autoplay": false,
-        "autorotate_speed": 2,
-        "reveal": false,
-        "header-9d1d93318a4b7b3f0ad0448f2df73c18": null,
-        "rows": 1,
-        "show_load_more_button": false,
-        "button_label": "VER MAIS",
-        "header-404c81626a816065ead464c8bc4c33a4": null,
-        "carousel_on_mobile": true,
-        "items_per_row_mobile": 1.5,
-        "header-6aaf4bf0336a1987c1086191beb925e9": null,
-        "padding_top": 45,
-        "padding_bottom": 45,
-        "reset_spacing": true
-      },
       "blocks": {
         "collection_9yjmJ": {
           "type": "collection",
-          "disabled": false,
           "settings": {
             "collection": "elements-armorx",
             "collection_title": "ArmorX",
@@ -214,7 +154,6 @@
         },
         "collection_YGRFn": {
           "type": "collection",
-          "disabled": false,
           "settings": {
             "collection": "elements-hybrid",
             "collection_title": "Hybrid",
@@ -223,7 +162,6 @@
         },
         "collection_kKBfp": {
           "type": "collection",
-          "disabled": false,
           "settings": {
             "collection": "elements-fusion",
             "collection_title": "FusionX",
@@ -236,20 +174,247 @@
         "collection_YGRFn",
         "collection_kKBfp"
       ],
-      "name": "Vitrine Principal"
+      "name": "Vitrine Principal",
+      "settings": {
+        "section_width": "stretch_width",
+        "color_scheme": "",
+        "heading": "Linhas BRK",
+        "description": "",
+        "show_view_all_button": true,
+        "header_size": "small",
+        "header_alignment": "center",
+        "tab_header_style": "horizontal",
+        "horizontal_tab_style": "fill",
+        "tab_button_custom_size": false,
+        "tab_button_font_size": 20,
+        "tab_button_font_size_mobile": 15,
+        "tab_button_padding_y": 10,
+        "tab_button_padding_x": 20,
+        "tab_header_postion": "default",
+        "display_mode": "carousel",
+        "items_to_show": 24,
+        "items_per_row": 5,
+        "column_gap": 15,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 2,
+        "reveal": false,
+        "rows": 1,
+        "show_load_more_button": false,
+        "button_label": "VER MAIS",
+        "carousel_on_mobile": true,
+        "items_per_row_mobile": 1.5,
+        "padding_top": 45,
+        "padding_bottom": 45,
+        "reset_spacing": true
+      }
     },
     "brk_hotspot_elements": {
       "type": "brk-hotspot-image",
-      "disabled": false,
+      "blocks": {
+        "shirt_armorx": {
+          "type": "shirt",
+          "settings": {
+            "title": "ArmorX",
+            "image": "shopify://shop_images/brk-linhas-armorx-v6.png",
+            "link": "shopify://collections/elements-armorx",
+            "cta_label": "Ver linha ArmorX"
+          }
+        },
+        "shirt_hybrid": {
+          "type": "shirt",
+          "settings": {
+            "title": "Hybrid",
+            "image": "shopify://shop_images/brk-linhas-hybrid-v6.png",
+            "link": "shopify://collections/elements-hybrid",
+            "cta_label": "Ver linha Hybrid"
+          }
+        },
+        "shirt_fusionx": {
+          "type": "shirt",
+          "settings": {
+            "title": "FusionX",
+            "image": "shopify://shop_images/brk-linhas-fusionx-v6.png",
+            "link": "shopify://collections/elements-fusion",
+            "cta_label": "Ver linha FusionX"
+          }
+        },
+        "hs_armorx_gola": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "1",
+            "title": "Gola com zíper",
+            "text": "<p>Gola alta com zíper: abra para ventilar quando esquenta e feche para cobrir o pescoço quando o sol aperta.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 59,
+            "anchor_y": 27,
+            "pos_x": 100,
+            "pos_y": 20,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 59,
+            "anchor_y_mobile": 27,
+            "pos_x_mobile": 84,
+            "pos_y_mobile": 18
+          }
+        },
+        "hs_armorx_luva": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "1",
+            "title": "Luva",
+            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 80,
+            "anchor_y": 91,
+            "pos_x": 100,
+            "pos_y": 78,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 80,
+            "anchor_y_mobile": 91,
+            "pos_x_mobile": 76,
+            "pos_y_mobile": 70
+          }
+        },
+        "hs_hybrid_capuz": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "2",
+            "title": "Capuz",
+            "text": "<p>Capuz que protege cabeça e pescoço do sol e ajuda no conforto térmico nos dias mais quentes.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 50,
+            "anchor_y": 5,
+            "pos_x": 100,
+            "pos_y": 4,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 50,
+            "anchor_y_mobile": 5,
+            "pos_x_mobile": 16,
+            "pos_y_mobile": 4
+          }
+        },
+        "hs_hybrid_luva": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "2",
+            "title": "Luva",
+            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 85,
+            "anchor_y": 91,
+            "pos_x": 110,
+            "pos_y": 74,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 85,
+            "anchor_y_mobile": 91,
+            "pos_x_mobile": 76,
+            "pos_y_mobile": 68
+          }
+        },
+        "hs_fusionx_capuz": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "3",
+            "title": "Capuz",
+            "text": "<p>Capuz que protege cabeça e pescoço do sol e ajuda no conforto térmico nos dias mais quentes.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 49,
+            "anchor_y": 8,
+            "pos_x": 100,
+            "pos_y": 3,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 49,
+            "anchor_y_mobile": 8,
+            "pos_x_mobile": 16,
+            "pos_y_mobile": 4
+          }
+        },
+        "hs_fusionx_bandana": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "3",
+            "title": "Bandana",
+            "text": "<p>Bandana integrada com microfuros: respiração fácil, estica sem apertar o rosto e também tem proteção UV50+.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 55,
+            "anchor_y": 24,
+            "pos_x": 100,
+            "pos_y": 16,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 55,
+            "anchor_y_mobile": 24,
+            "pos_x_mobile": 84,
+            "pos_y_mobile": 14
+          }
+        },
+        "hs_fusionx_luva": {
+          "type": "hotspot",
+          "settings": {
+            "shirt": "3",
+            "title": "Luva",
+            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
+            "product": "",
+            "link_label": "",
+            "link": "",
+            "zoom": 200,
+            "zoom_mobile": 240,
+            "anchor_x": 92,
+            "anchor_y": 91,
+            "pos_x": 110,
+            "pos_y": 74,
+            "same_position_mobile": false,
+            "anchor_x_mobile": 92,
+            "anchor_y_mobile": 91,
+            "pos_x_mobile": 76,
+            "pos_y_mobile": 68
+          }
+        }
+      },
+      "block_order": [
+        "shirt_armorx",
+        "shirt_hybrid",
+        "shirt_fusionx",
+        "hs_armorx_gola",
+        "hs_armorx_luva",
+        "hs_hybrid_capuz",
+        "hs_hybrid_luva",
+        "hs_fusionx_capuz",
+        "hs_fusionx_bandana",
+        "hs_fusionx_luva"
+      ],
+      "name": "Hotspots Elements",
       "settings": {
-        "paragraph-8a1dcde097055e1533f79e428df35d39": null,
-        "header-fc2115b11bacfd0a011a34bfd4d564fe": null,
         "stage_height": 80,
         "stage_height_mobile": 60,
         "stage_height_zoom_mobile": 42,
         "image_scale": 84,
         "image_scale_mobile": 82,
-        "header-5dd368b0ed40e49874346bd83ee60cb8": null,
         "animations": true,
         "float": true,
         "pulse": true,
@@ -257,7 +422,6 @@
         "zoom_focus_x": 50,
         "card_width": 460,
         "keep_logo_zoom": true,
-        "header-40898849a2cd342effdc2f55a7780d98": null,
         "section_width": "container",
         "head_x": 4,
         "head_y": 40,
@@ -268,7 +432,6 @@
         "heading": "Conheça as linhas BRK",
         "heading_size": 40,
         "heading_size_mobile": 24,
-        "logo": null,
         "logo_width": 420,
         "logo_gap_top": 0,
         "logo_gap": 0,
@@ -297,20 +460,16 @@
         "back_label": "Voltar",
         "heading_style": "normal",
         "text_align_mobile": "center",
-        "header-9982fc24052e194bac0110dfedc231d1": null,
         "show_labels": true,
         "labels_mobile": true,
         "dot_size": 36,
         "dot_size_mobile": 28,
-        "header-36c312c92cf017d9ad024d0f8447275e": null,
         "bg_top": "#0d1b2a",
         "bg_bottom": "#05080d",
         "tint_enable": true,
         "tint_color": "#135ed1",
         "tint_opacity": 45,
         "tint_style": "radial",
-        "bg_image": null,
-        "bg_image_mobile": null,
         "bg_fit": "cover",
         "bg_position": "center center",
         "bg_blend": "overlay",
@@ -324,267 +483,39 @@
         "line_color": "#ffffff",
         "card_bg": "#ffffff",
         "card_text": "#111111",
-        "header-dcbe7a248ad7b7cffa2cf8da5d041150": null,
         "top_fade": false,
         "top_overlap": 110,
         "top_overlap_mobile": 40,
-        "header-6a9d7aa046ec031e1b53713041d98ddb": null,
         "padding_top": 24,
         "padding_bottom": 60,
         "padding_top_mobile": 32,
         "padding_bottom_mobile": 40
-      },
+      }
+    },
+    "collection_tab_gQA4W": {
+      "type": "collection-tab",
       "blocks": {
-        "shirt_armorx": {
-          "type": "shirt",
-          "disabled": false,
+        "collection_mnQa7": {
+          "type": "collection",
           "settings": {
-            "paragraph-28f5b1ac65c0d505768a1c609b14f62a": null,
-            "title": "ArmorX",
-            "image": "shopify://shop_images/brk-linhas-armorx-v6.png",
-            "link": "shopify://collections/elements-armorx",
-            "cta_label": "Ver linha ArmorX"
-          }
-        },
-        "shirt_hybrid": {
-          "type": "shirt",
-          "disabled": false,
-          "settings": {
-            "paragraph-9436a779ddb4bf6af917de7b9ec801b2": null,
-            "title": "Hybrid",
-            "image": "shopify://shop_images/brk-linhas-hybrid-v6.png",
-            "link": "shopify://collections/elements-hybrid",
-            "cta_label": "Ver linha Hybrid"
-          }
-        },
-        "shirt_fusionx": {
-          "type": "shirt",
-          "disabled": false,
-          "settings": {
-            "paragraph-9b09b46b3950369de40365a9a5c7a18e": null,
-            "title": "FusionX",
-            "image": "shopify://shop_images/brk-linhas-fusionx-v6.png",
-            "link": "shopify://collections/elements-fusion",
-            "cta_label": "Ver linha FusionX"
-          }
-        },
-        "hs_armorx_gola": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "1",
-            "title": "Gola com zíper",
-            "text": "<p>Gola alta com zíper: abra para ventilar quando esquenta e feche para cobrir o pescoço quando o sol aperta.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-2630e653745df18f294bace33fc9a094": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-05b80aae6c55ffa32bb64e0623ab8003": null,
-            "paragraph-f0a5cb105e63b22a8e1751f02e157de9": null,
-            "anchor_x": 59,
-            "anchor_y": 27,
-            "pos_x": 100,
-            "pos_y": 20,
-            "header-156f30e9e2af4ac0b954548adf1138a0": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 59,
-            "anchor_y_mobile": 27,
-            "pos_x_mobile": 84,
-            "pos_y_mobile": 18
-          }
-        },
-        "hs_armorx_luva": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "1",
-            "title": "Luva",
-            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-bd1ad601b46c65a638ba20f61875d8ba": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-d8febd3db215e2906cd50cacf37684ff": null,
-            "paragraph-e79b0bfe615d18eeb9aa02e65ab85943": null,
-            "anchor_x": 80,
-            "anchor_y": 91,
-            "pos_x": 100,
-            "pos_y": 78,
-            "header-c7f61e6b8690542df01eff1981ba0c5b": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 80,
-            "anchor_y_mobile": 91,
-            "pos_x_mobile": 76,
-            "pos_y_mobile": 70
-          }
-        },
-        "hs_hybrid_capuz": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "2",
-            "title": "Capuz",
-            "text": "<p>Capuz que protege cabeça e pescoço do sol e ajuda no conforto térmico nos dias mais quentes.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-973da3b8d9fac7f9d3a574b778a04377": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-987ae56172379a3efe108c4d03eefee5": null,
-            "paragraph-f549ffa583045ed1a5976b5d8500268e": null,
-            "anchor_x": 50,
-            "anchor_y": 5,
-            "pos_x": 100,
-            "pos_y": 4,
-            "header-ced6bf879ff19acf80a400d35a97b996": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 50,
-            "anchor_y_mobile": 5,
-            "pos_x_mobile": 16,
-            "pos_y_mobile": 4
-          }
-        },
-        "hs_hybrid_luva": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "2",
-            "title": "Luva",
-            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-58b297c7dc1bf958eff727d18241bbba": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-1e1cd1747ca9fc75e4a18563298b5602": null,
-            "paragraph-f9fa19f9ce52c0c9a2a61292c5401a58": null,
-            "anchor_x": 85,
-            "anchor_y": 91,
-            "pos_x": 110,
-            "pos_y": 74,
-            "header-6a254189155e2a780d181b5ab19ad691": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 85,
-            "anchor_y_mobile": 91,
-            "pos_x_mobile": 76,
-            "pos_y_mobile": 68
-          }
-        },
-        "hs_fusionx_capuz": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "3",
-            "title": "Capuz",
-            "text": "<p>Capuz que protege cabeça e pescoço do sol e ajuda no conforto térmico nos dias mais quentes.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-3db1c8e548cd54e505a9f97a7a4c6425": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-b296bcd7c124bbb845899e1f61bfce29": null,
-            "paragraph-f31e5ce92fdf39a49f73bee87cdbef14": null,
-            "anchor_x": 49,
-            "anchor_y": 8,
-            "pos_x": 100,
-            "pos_y": 3,
-            "header-cc0d35395dc403fd534dbb79e60e1723": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 49,
-            "anchor_y_mobile": 8,
-            "pos_x_mobile": 16,
-            "pos_y_mobile": 4
-          }
-        },
-        "hs_fusionx_bandana": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "3",
-            "title": "Bandana",
-            "text": "<p>Bandana integrada com microfuros: respiração fácil, estica sem apertar o rosto e também tem proteção UV50+.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-28e52eb9ef9d336884f79a691bbe5635": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-f267dad8b2cf780bef51a0c154a1f1ba": null,
-            "paragraph-3613777fb4648b45a2306e7a2751a65e": null,
-            "anchor_x": 55,
-            "anchor_y": 24,
-            "pos_x": 100,
-            "pos_y": 16,
-            "header-9e9f5e281241b3acc0fd2c1226f46ae7": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 55,
-            "anchor_y_mobile": 24,
-            "pos_x_mobile": 84,
-            "pos_y_mobile": 14
-          }
-        },
-        "hs_fusionx_luva": {
-          "type": "hotspot",
-          "disabled": false,
-          "settings": {
-            "shirt": "3",
-            "title": "Luva",
-            "text": "<p>Luva integrada no punho que protege o dorso da mão do sol, sem tirar a liberdade de movimento.</p>",
-            "product": "",
-            "link_label": "",
-            "link": "",
-            "header-a2d52c7cfd87e11e446ac37c167dc229": null,
-            "zoom": 200,
-            "zoom_mobile": 240,
-            "header-c1a70b40e7ca82a11fa26088abfa823f": null,
-            "paragraph-e6f49a63f2f2f417a7b8c066a880139a": null,
-            "anchor_x": 92,
-            "anchor_y": 91,
-            "pos_x": 110,
-            "pos_y": 74,
-            "header-ebb71a512ccdc9b857ec3f4a99cb0bf4": null,
-            "same_position_mobile": false,
-            "anchor_x_mobile": 92,
-            "anchor_y_mobile": 91,
-            "pos_x_mobile": 76,
-            "pos_y_mobile": 68
+            "collection": "amazon-2-0",
+            "collection_title": "Confira as ofertas",
+            "view_all_collection": ""
           }
         }
       },
       "block_order": [
-        "shirt_armorx",
-        "shirt_hybrid",
-        "shirt_fusionx",
-        "hs_armorx_gola",
-        "hs_armorx_luva",
-        "hs_hybrid_capuz",
-        "hs_hybrid_luva",
-        "hs_fusionx_capuz",
-        "hs_fusionx_bandana",
-        "hs_fusionx_luva"
+        "collection_mnQa7"
       ],
-      "name": "Hotspots Elements"
-    },
-    "collection_tab_gQA4W": {
-      "type": "collection-tab",
-      "disabled": false,
+      "name": "Tralhas de Pesca",
       "settings": {
         "section_width": "stretch_width",
         "color_scheme": "",
-        "header-1a8f36dfccbd5aa1f00285ca4eff435e": null,
         "heading": "Coleção Amazon 2.0",
         "description": "",
         "show_view_all_button": true,
         "header_size": "small",
         "header_alignment": "center",
-        "header-8618dea9f55debac5282f7aec171210e": null,
         "tab_header_style": "horizontal",
         "horizontal_tab_style": "underline",
         "tab_button_custom_size": false,
@@ -597,75 +528,30 @@
         "items_to_show": 24,
         "items_per_row": 5,
         "column_gap": 15,
-        "header-9e99f9d6a1d1a441d7cf4f3c933dbee8": null,
         "show_arrow": true,
         "carousel_pagination": "show_dots",
         "infinite": false,
         "autoplay": false,
         "autorotate_speed": 2,
         "reveal": false,
-        "header-32fd32c97d21c6198b7e30c903f94243": null,
         "rows": 1,
         "show_load_more_button": false,
         "button_label": "VER MAIS",
-        "header-61ae52c21b4bb44008aef222ae223adf": null,
         "carousel_on_mobile": true,
         "items_per_row_mobile": 1.5,
-        "header-afe17759f7ff06b73f480dcb7678a35a": null,
         "padding_top": 45,
         "padding_bottom": 45,
         "reset_spacing": true
-      },
-      "blocks": {
-        "collection_mnQa7": {
-          "type": "collection",
-          "disabled": false,
-          "settings": {
-            "collection": "amazon-2-0",
-            "collection_title": "Confira as ofertas",
-            "view_all_collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "collection_mnQa7"
-      ],
-      "name": "Tralhas de Pesca"
+      }
     },
     "banner_carousel_DY8ed": {
       "type": "banner-carousel",
-      "disabled": false,
-      "settings": {
-        "header-5419c5039b60d840be9eba19fe99d3c2": null,
-        "heading": "Nossas Coleções",
-        "header_size": "h3",
-        "header_alignment": "left",
-        "header-ad6dbba7afb7de26a8959e7f4e1ba396": null,
-        "section_width": "stretch_width",
-        "card_width_desktop": 370,
-        "items_per_row_mobile": "1.5",
-        "card_scale_mobile": 135,
-        "column_gap": 12,
-        "card_radius": 6,
-        "color_scheme": "",
-        "header-8d36fc48a325a53930c3e4925b4d7656": null,
-        "show_arrows": true,
-        "show_dots": "none",
-        "autoplay": false,
-        "autoplay_speed": 2,
-        "loop": false,
-        "header-f9216a24af4f32a3f6214278912ad032": null,
-        "padding_top": 30,
-        "padding_bottom": 0
-      },
       "blocks": {
         "card_4ajXT": {
           "type": "card",
           "name": "Mais vendidas (masculinas)",
-          "disabled": false,
           "settings": {
             "image": "shopify://shop_images/01_f3828eab-a25b-4295-9c99-ed9b958035c4.png",
-            "image_mobile": null,
             "collection": "",
             "link": "shopify://collections/mais-vendidos-masculino",
             "label": ""
@@ -674,10 +560,8 @@
         "card_LDmTz": {
           "type": "card",
           "name": "Mais vendidas (femininas)",
-          "disabled": false,
           "settings": {
             "image": "shopify://shop_images/02_dea0f2d6-5a2d-4923-837f-5f3eae6a7e27.png",
-            "image_mobile": null,
             "collection": "",
             "link": "shopify://collections/mais-vendidas-femininas",
             "label": ""
@@ -686,10 +570,8 @@
         "card_Fid93": {
           "type": "card",
           "name": "Face Funny",
-          "disabled": false,
           "settings": {
             "image": "shopify://shop_images/03_60d977dc-42cb-425a-8240-f8ada2c4611c.png",
-            "image_mobile": null,
             "collection": "",
             "link": "shopify://collections/funny-face",
             "label": ""
@@ -698,10 +580,8 @@
         "card_3kwU6": {
           "type": "card",
           "name": "Tralhas",
-          "disabled": false,
           "settings": {
             "image": "shopify://shop_images/04_a0617118-b882-4b81-b797-08167838e323.png",
-            "image_mobile": null,
             "collection": "",
             "link": "shopify://collections/super-ofertas-🔥",
             "label": ""
@@ -712,7 +592,6 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Card_MASTERX.webp",
-            "image_mobile": null,
             "collection": "camisas-master",
             "link": "",
             "label": ""
@@ -723,7 +602,6 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Card_HYBRID.webp",
-            "image_mobile": null,
             "collection": "hybrid-cax-2026",
             "link": "",
             "label": ""
@@ -734,7 +612,6 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Card_FUSIONX.webp",
-            "image_mobile": null,
             "collection": "linha-fusion-2026",
             "link": "",
             "label": ""
@@ -745,7 +622,6 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Card_ARMORX.webp",
-            "image_mobile": null,
             "collection": "colecao-armorx-2026",
             "link": "",
             "label": ""
@@ -756,7 +632,6 @@
           "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Card_ADVENTURE.png",
-            "image_mobile": null,
             "collection": "camisas-adventure",
             "link": "",
             "label": ""
@@ -774,84 +649,101 @@
         "card_QqzGT",
         "card_4FR6H"
       ],
-      "name": "Banner Carousel"
+      "name": "Banner Carousel",
+      "settings": {
+        "heading": "Nossas Coleções",
+        "header_size": "h3",
+        "header_alignment": "left",
+        "section_width": "stretch_width",
+        "card_width_desktop": 370,
+        "items_per_row_mobile": "1.5",
+        "card_scale_mobile": 135,
+        "column_gap": 12,
+        "card_radius": 6,
+        "color_scheme": "",
+        "show_arrows": true,
+        "show_dots": "none",
+        "autoplay": false,
+        "autoplay_speed": 2,
+        "loop": false,
+        "padding_top": 30,
+        "padding_bottom": 0
+      }
     },
     "divider_PhNhz": {
       "type": "divider",
-      "disabled": false,
+      "name": "t:sections.divider.name",
       "settings": {
         "section_width": "container",
         "border_height": 1,
         "border_color": "#ebebeb",
-        "header-621381af4ce84876491359a408dd7ded": null,
         "reset_spacing": false
-      },
-      "blocks": {},
-      "block_order": [],
-      "name": "t:sections.divider.name"
+      }
     },
     "products_carousel_wpW8Q": {
       "type": "products-carousel",
       "disabled": true,
+      "name": "t:sections.products-carousel.name",
       "settings": {
         "section_width": "stretch_width",
         "color_scheme": "",
-        "header-ce4520c23c3bd74f8ba5296d72dd4160": null,
         "heading": "Camisas Adventure X",
         "description": "",
         "show_view_all_button": true,
         "header_size": "medium",
         "header_alignment": "center",
-        "header-61cd02ed4c2d1027a1fe0a331caf202c": null,
         "collection": "camisas-adventure",
         "items_to_show": 8,
         "items_per_row": 3,
         "column_gap": 30,
-        "header-1d530f37abc5ffc89de4951329bae3c6": null,
         "show_banner": false,
         "sticky_banner": false,
         "banner_width": 30,
         "position": "left",
         "banner_link": "",
         "banner_type": "image",
-        "banner_image": null,
         "video_url": "",
-        "local_video": null,
         "video_autoplay": true,
-        "header-488e6d5ce4ae7d000b0dc84f3d78e851": null,
         "show_arrow": true,
         "carousel_pagination": "show_dots",
         "infinite": false,
         "autoplay": false,
         "autorotate_speed": 5,
         "reveal": false,
-        "header-d784b898cfc922fda7760a8c54034735": null,
         "items_per_row_mobile": 1.5,
-        "header-059cd22053124d33435cbff7106e1386": null,
         "padding_top": 35,
         "padding_bottom": 35,
         "reset_spacing": true
-      },
-      "blocks": {},
-      "block_order": [],
-      "name": "t:sections.products-carousel.name"
+      }
     },
     "collection_tab_pp6Vg": {
       "type": "collection-tab",
+      "blocks": {
+        "collection_TagMH": {
+          "type": "collection",
+          "settings": {
+            "collection": "camisas-adventure",
+            "collection_title": "Novas Camisas Adventure X",
+            "view_all_collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_TagMH"
+      ],
       "disabled": true,
       "custom_css": [
         ".collection-tab__tab-item {font-size: 16px;}"
       ],
+      "name": "Adventure",
       "settings": {
         "section_width": "stretch_width",
         "color_scheme": "",
-        "header-1ffce6ef201bde5797cfc02739916cc8": null,
         "heading": "Camisa Adventure X",
         "description": "",
         "show_view_all_button": true,
         "header_size": "medium",
         "header_alignment": "center",
-        "header-248eb8e97e2f7d80048cf78acd15e059": null,
         "tab_header_style": "horizontal",
         "horizontal_tab_style": "underline",
         "tab_button_custom_size": false,
@@ -864,114 +756,94 @@
         "items_to_show": 24,
         "items_per_row": 5,
         "column_gap": 15,
-        "header-12bec05d67266f636db6ab45138e4cf9": null,
         "show_arrow": true,
         "carousel_pagination": "show_dots",
         "infinite": false,
         "autoplay": false,
         "autorotate_speed": 2,
         "reveal": false,
-        "header-72f1552d39e6d575dd95758ee7914831": null,
         "rows": 1,
         "show_load_more_button": false,
         "button_label": "VER MAIS",
-        "header-c9be5004ed0b2eff16e70ad4467ed195": null,
         "carousel_on_mobile": true,
         "items_per_row_mobile": 1.5,
-        "header-31d8c53a08dc45f24771f5487a0af695": null,
         "padding_top": 20,
         "padding_bottom": 20,
         "reset_spacing": true
-      },
-      "blocks": {
-        "collection_TagMH": {
-          "type": "collection",
-          "disabled": false,
-          "settings": {
-            "collection": "camisas-adventure",
-            "collection_title": "Novas Camisas Adventure X",
-            "view_all_collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "collection_TagMH"
-      ],
-      "name": "Adventure"
+      }
     },
     "products_carousel_QPpXY": {
       "type": "products-carousel",
       "disabled": true,
+      "name": "t:sections.products-carousel.name",
       "settings": {
         "section_width": "fluid_container",
         "color_scheme": "",
-        "header-d2f89451966b3dce3ca65a3ef55b61a0": null,
         "heading": "Coleção RaptorX",
         "description": "<strong>Oferta Exclusiva!</strong>",
         "show_view_all_button": false,
         "header_size": "small",
         "header_alignment": "center",
-        "header-c5632f15bad41bea3a311012a11a2ea2": null,
         "collection": "raptorx",
         "items_to_show": 4,
         "items_per_row": 4,
         "column_gap": 30,
-        "header-62cb927abcf5a5f541d623369dbf1159": null,
         "show_banner": false,
         "sticky_banner": false,
         "banner_width": 30,
         "position": "left",
         "banner_link": "",
         "banner_type": "image",
-        "banner_image": null,
         "video_url": "",
-        "local_video": null,
         "video_autoplay": true,
-        "header-87869cd15c230d0a07c3267a54076cc3": null,
         "show_arrow": false,
         "carousel_pagination": "show_dots_on_mobile",
         "infinite": false,
         "autoplay": false,
         "autorotate_speed": 5,
         "reveal": false,
-        "header-c11e0c1bf8d8ce1b13e50d050417c2a9": null,
         "items_per_row_mobile": 1.5,
-        "header-70692ffb3444d2233b19f9c9c9b05258": null,
         "padding_top": 20,
         "padding_bottom": 0,
         "reset_spacing": false
-      },
-      "blocks": {},
-      "block_order": [],
-      "name": "t:sections.products-carousel.name"
+      }
     },
     "divider_bHGnT": {
       "type": "divider",
-      "disabled": false,
+      "name": "t:sections.divider.name",
       "settings": {
         "section_width": "container",
         "border_height": 1,
         "border_color": "#ebebeb",
-        "header-2be0d6d8d9e6e9307eac87161f44e286": null,
         "reset_spacing": false
-      },
-      "blocks": {},
-      "block_order": [],
-      "name": "t:sections.divider.name"
+      }
     },
     "collection_tab_Ei9xq7": {
       "type": "collection-tab",
+      "blocks": {
+        "collection_dLGAyF": {
+          "type": "collection",
+          "name": "Calçados de Pesca - Envio Full",
+          "settings": {
+            "collection": "envio-full-camisas",
+            "collection_title": "Envio Imediato + BRINDE 🎁",
+            "view_all_collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_dLGAyF"
+      ],
       "disabled": true,
+      "name": "Envio FULL",
       "settings": {
         "section_width": "fluid_container",
         "color_scheme": "",
-        "header-fb15ed1bf2882c9f0623654a5caa30ef": null,
         "heading": "",
         "description": "",
         "show_view_all_button": false,
         "header_size": "medium",
         "header_alignment": "center",
-        "header-f792a2c43239182ffee3ec8940423318": null,
         "tab_header_style": "horizontal",
         "horizontal_tab_style": "underline",
         "tab_button_custom_size": false,
@@ -984,62 +856,27 @@
         "items_to_show": 24,
         "items_per_row": 5,
         "column_gap": 30,
-        "header-2938b8d8b8228f3c4f635754e459443b": null,
         "show_arrow": true,
         "carousel_pagination": "show_dots",
         "infinite": true,
         "autoplay": false,
         "autorotate_speed": 3,
         "reveal": false,
-        "header-faa99499e20b23a8c588a296e7e1fcdd": null,
         "rows": 2,
         "show_load_more_button": true,
         "button_label": "Ver +",
-        "header-c23da74f8df1e69f17a46d7cd71aa5e9": null,
         "carousel_on_mobile": true,
         "items_per_row_mobile": 1.5,
-        "header-b7aeb012f5aea66ade1990969a7343f4": null,
         "padding_top": 20,
         "padding_bottom": 15,
         "reset_spacing": true
-      },
-      "blocks": {
-        "collection_dLGAyF": {
-          "type": "collection",
-          "name": "Calçados de Pesca - Envio Full",
-          "disabled": false,
-          "settings": {
-            "collection": "envio-full-camisas",
-            "collection_title": "Envio Imediato + BRINDE 🎁",
-            "view_all_collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "collection_dLGAyF"
-      ],
-      "name": "Envio FULL"
+      }
     },
     "faq_xRQfV": {
       "type": "faq",
-      "disabled": false,
-      "settings": {
-        "section_width": "container",
-        "color_scheme": "",
-        "header-216d3eaa1274d19dbdb712d1ccd62842": null,
-        "heading": "Perguntas Frequentes",
-        "description": "",
-        "header_size": "medium",
-        "header_alignment": "center",
-        "header-7cba97eeeabfc65ee2e558ee103792ab": null,
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "reset_spacing": false
-      },
       "blocks": {
         "faq_items_GVF8rj": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "Os produtos da BRK possuem proteção solar real?",
             "faq_content": "Sim. Nossas camisas contam com a tecnologia <strong>UV50+</strong>, que bloqueia até 98% dos raios UVA e UVB. Essa proteção é aplicada diretamente nas fibras do tecido, o que garante que a eficácia não saia nas lavagens, mantendo você seguro durante toda a vida útil da peça.",
@@ -1048,7 +885,6 @@
         },
         "faq_items_Dnrh3z": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "Qual é o diferencial do tecido das camisas BRK?",
             "faq_content": "Utilizamos tecidos de alta tecnologia, que permite a rápida evaporação do suor, mantendo o corpo seco e em temperatura agradável, mesmo em atividades sob sol intenso ou práticas esportivas.",
@@ -1057,7 +893,6 @@
         },
         "faq_items_aFfMWb": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "Como escolher o tamanho ideal para mim?",
             "faq_content": "Em cada página de produto, disponibilizamos uma <strong>Tabela de Medidas</strong>. Recomendamos comparar as medidas de uma peça que você já usa com os nossos valores.",
@@ -1066,7 +901,6 @@
         },
         "faq_items_3Pqe8Y": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "As cores das camisas desbotam com o tempo?",
             "faq_content": "Não. Utilizamos um processo de sublimação de alta definição. Isso garante que as estampas e cores permaneçam vivas e vibrantes mesmo após diversas lavagens e exposição prolongada ao sol.",
@@ -1075,7 +909,6 @@
         },
         "faq_items_dbpgCr": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "Quais são as formas de pagamento e prazos de entrega?",
             "faq_content": "Aceitamos as principais bandeiras de cartão de crédito (com parcelamento) e PIX. O prazo de entrega varia de acordo com a sua região e a modalidade de frete escolhida no carrinho.",
@@ -1084,7 +917,6 @@
         },
         "faq_items_H6g6rw": {
           "type": "faq-items",
-          "disabled": false,
           "settings": {
             "faq_title": "Posso trocar o produto se não servir?",
             "faq_content": "Se você recebeu um produto e não ficou satisfeito ou ele simplesmente não serviu, é possível fazer a solicitação devolução para estorno <strong>em até 7 dias corridos após a entrega</strong>. Para isso, o produto deverá estar em sua embalagem original, sem indícios de uso e com todos os itens e acessórios recebidos. Para os casos de insatisfação com o produto adquirido, solicite a troca, através do nosso Portal de Trocas e Devoluções, pelo endereço <a href=\"https://brkagro.troque.app.br/\" target=\"_blank\">https://brkfishing.troque.app.br/</a>",
@@ -1100,7 +932,18 @@
         "faq_items_dbpgCr",
         "faq_items_H6g6rw"
       ],
-      "name": "t:sections.faq.presets.name"
+      "name": "t:sections.faq.presets.name",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Perguntas Frequentes",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
     },
     "video_bubble_KRgEh": {
       "type": "video-bubble",
@@ -1108,45 +951,30 @@
       "custom_css": [
         "* {z-index: 13;}"
       ],
+      "name": "Video Bubble",
       "settings": {
-        "header-ad5f7d5e79737ede070d0f3e37846f18": null,
         "video": "shopify://files/videos/TENIS RAPTOR X.mp4",
-        "header-0852d12ca2ed04611db48eb649ec8922": null,
         "bubble_size": 70,
         "border_width": 1,
         "border_color": "#8f3104",
         "border_radius": 50,
-        "header-9cbf71b756852aa5862505702144206b": null,
         "label_text": "RAPTORX",
         "link_url": "shopify://products/tenis-de-pesca-raptor-x-preto",
-        "header-322e93737e4ec454ad362db10c7666c8": null,
         "offset_left": 20,
         "offset_bottom": 100
-      },
-      "blocks": {},
-      "block_order": [],
-      "name": "Video Bubble"
+      }
     },
     "slideshow_8KKtNU": {
-      "settings": {
-        "slide_effect": "slide",
-        "autoplay": true,
-        "autorotate_speed": 6,
-        "content_below_image": false
-      },
       "blocks": {
         "slider_item_y6MjK": {
           "type": "slider_item",
-          "disabled": true,
           "name": "Black Friday",
+          "disabled": true,
           "settings": {
-            "header-03e5942406d82e34d8fc37cdb1538026": null,
             "image": "shopify://shop_images/FULLBANNER_BRKAGRO_AMARELO.gif",
             "image_mobile": "shopify://shop_images/Escolha_2_produtos_e_ganhe_40_OFF_no_2.gif",
-            "local_video": null,
             "overlay_opacity": 0,
             "link_banner": "shopify://pages/black-week",
-            "header-4a41b2d53649dee02e325610d3be0fd8": null,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
             "heading": "",
@@ -1157,33 +985,26 @@
             "second_button_label": "",
             "second_button_link": "shopify://collections/camisa-fusionx-feminino",
             "second_button_style": false,
-            "header-603747dcf21266dc615764dd4d22f5ea": null,
             "content_alignment": "left",
             "content_position": "bottom-left",
             "content_width": "full_width",
             "content_max_width": 100,
             "content_padding_block": 60,
             "content_padding_inline": 60,
-            "header-bd2f220e40191c927b50e52c07a4f5f8": null,
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "header-7ce39b4fa2d890e0de99fccd4997be91": null,
             "content_alignment_mobile": "center"
           }
         },
         "slider_item_MzKCV": {
           "type": "slider_item",
           "name": "Amazon",
-          "disabled": false,
           "settings": {
-            "header-65f9d1a721fe6d25368020ef4578d040": null,
             "image": "shopify://shop_images/DeskAmazon.png",
             "image_mobile": "shopify://shop_images/MobileAmazon.png",
-            "local_video": null,
             "overlay_opacity": 0,
             "link_banner": "shopify://collections/amazon-2-0",
-            "header-b0b5e66d0f6ff19561d70340636a9aa1": null,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
             "heading": "",
@@ -1194,33 +1015,26 @@
             "second_button_label": "",
             "second_button_link": "shopify://collections/camisa-fusionx-feminino",
             "second_button_style": false,
-            "header-1f03967be6585aeb8d5819d9a00da685": null,
             "content_alignment": "left",
             "content_position": "bottom-left",
             "content_width": "full_width",
             "content_max_width": 100,
             "content_padding_block": 60,
             "content_padding_inline": 60,
-            "header-61f5a0f27a929fa24be3f095cc931064": null,
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "header-2e03c09664296b424a39c7b9e7807667": null,
             "content_alignment_mobile": "center"
           }
         },
         "slider_item_gJk6p": {
           "type": "slider_item",
           "name": "Verão BRK",
-          "disabled": false,
           "settings": {
-            "header-fcb6dc086714d26f619a4b8963d0c712": null,
             "image": "shopify://shop_images/BannerDesk.gif",
             "image_mobile": "shopify://shop_images/BannerMob.gif",
-            "local_video": null,
             "overlay_opacity": 0,
-            "link_banner": "shopify://collections/poliamida-segunda-pele",
-            "header-80e0ebdfc05e753b3348605d5b9b8c78": null,
+            "link_banner": "shopify://collections/segunda-pele",
             "slider_effect": "effect_fadeinup",
             "subheading": "",
             "heading": "",
@@ -1231,33 +1045,26 @@
             "second_button_label": "",
             "second_button_link": "shopify://collections/camisa-fusionx-feminino",
             "second_button_style": false,
-            "header-88b25eb710fb9f98a26a4abd345618e1": null,
             "content_alignment": "left",
             "content_position": "bottom-left",
             "content_width": "full_width",
             "content_max_width": 100,
             "content_padding_block": 60,
             "content_padding_inline": 60,
-            "header-a00838e071f54c291750d5117265414d": null,
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "header-8c06e302796896fb0ef48989b14c7028": null,
             "content_alignment_mobile": "center"
           }
         },
         "slider_item_PiP3V": {
           "type": "slider_item",
           "name": "ArmorX",
-          "disabled": false,
           "settings": {
-            "header-ee766f58a9b3dc074faf8d513ceafd17": null,
             "image": "shopify://shop_images/DeskCampeas.png",
             "image_mobile": "shopify://shop_images/MobileCampeas.png",
-            "local_video": null,
             "overlay_opacity": 0,
             "link_banner": "shopify://collections/colecao-armorx-2026",
-            "header-1b548382718b8366a9a757bd19f873b8": null,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
             "heading": "",
@@ -1268,33 +1075,27 @@
             "second_button_label": "",
             "second_button_link": "",
             "second_button_style": false,
-            "header-a059639a83195aa836064b42980de6f8": null,
             "content_alignment": "left",
             "content_position": "bottom-left",
             "content_width": "full_width",
             "content_max_width": 100,
             "content_padding_block": 60,
             "content_padding_inline": 60,
-            "header-d5615bbe363a6320fbd47366259c0d6f": null,
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "header-6a113049ff576ba8d283fb6f3df26f01": null,
             "content_alignment_mobile": "center"
           }
         },
         "slider_item_tMEw9": {
           "type": "slider_item",
-          "disabled": true,
           "name": "Bonés",
+          "disabled": true,
           "settings": {
-            "header-b8e03ddf4addeea93fdc88f7889adec1": null,
             "image": "shopify://shop_images/DeskBones.png",
             "image_mobile": "shopify://shop_images/MobileBones.png",
-            "local_video": null,
             "overlay_opacity": 0,
             "link_banner": "shopify://collections/bones-de-pesca-vestuario-e-acessorios",
-            "header-5842044610e748b5d60c8b47fcc86c59": null,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
             "heading": "",
@@ -1305,18 +1106,15 @@
             "second_button_label": "",
             "second_button_link": "",
             "second_button_style": false,
-            "header-ec6f946d618706ae3067aa3ef0642067": null,
             "content_alignment": "left",
             "content_position": "bottom-left",
             "content_width": "full_width",
             "content_max_width": 100,
             "content_padding_block": 60,
             "content_padding_inline": 60,
-            "header-1b3c7d9dd66d52280f7cedc952f87558": null,
             "show_content_background": false,
             "content_background": "#ffffff",
             "content_box_opacity": 100,
-            "header-b95c65b8b1c5ba60788be66074465966": null,
             "content_alignment_mobile": "center"
           }
         }
@@ -1327,19 +1125,17 @@
         "slider_item_PiP3V",
         "slider_item_MzKCV",
         "slider_item_tMEw9"
-      ]
+      ],
+      "settings": {
+        "slide_effect": "slide",
+        "autoplay": true,
+        "autorotate_speed": 6
+      }
     },
     "collection_list_VmEYkJ": {
-      "disabled": true,
-      "settings": {
-        "heading": "",
-        "padding_top": 25,
-        "padding_bottom": 0
-      },
       "blocks": {
         "collection_dGqYQ": {
           "type": "collection",
-          "disabled": false,
           "settings": {
             "collection": "colecao-armorx-2026",
             "collection_image": "shopify://shop_images/armorx_brk_fishing_1.png",
@@ -1353,8 +1149,7 @@
           }
         },
         "collection_kUA3MH": {
-          "disabled": true,
-          "settings": {}
+          "disabled": true
         },
         "collection_fyfMEN": {
           "settings": {
@@ -1370,9 +1165,31 @@
         "collection_kUA3MH",
         "collection_ctTBpd",
         "collection_fyfMEN"
-      ]
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "padding_top": 25,
+        "padding_bottom": 0
+      }
     },
     "scrolling_text_U3mttg": {
+      "blocks": {
+        "scrolling_text_Bmp7bG": {
+          "settings": {
+            "content": "<strong>FRETE FIXO R$9,90</strong>"
+          }
+        },
+        "scrolling_text_7defWk": {
+          "settings": {
+            "content": "ENVIO RÁPIDO"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_Bmp7bG",
+        "scrolling_text_7defWk"
+      ],
       "disabled": true,
       "custom_css": [
         "* {color: white; background-color: #1e1e20;}"
@@ -1384,42 +1201,9 @@
         "space_between_text": 60,
         "padding_top": 12,
         "padding_bottom": 12
-      },
-      "blocks": {
-        "scrolling_text_Bmp7bG": {
-          "settings": {
-            "content": "<strong>FRETE FIXO R$9,90</strong>"
-          }
-        },
-        "scrolling_text_7defWk": {
-          "disabled": false,
-          "settings": {
-            "content": "ENVIO RÁPIDO"
-          }
-        }
-      },
-      "block_order": [
-        "scrolling_text_Bmp7bG",
-        "scrolling_text_7defWk"
-      ]
+      }
     },
     "collection_tab_UNybtX": {
-      "disabled": true,
-      "settings": {
-        "section_width": "fluid_container",
-        "display_mode": "grid",
-        "items_to_show": 24,
-        "items_per_row": 5,
-        "column_gap": 30,
-        "show_arrow": false,
-        "infinite": false,
-        "autoplay": false,
-        "reveal": false,
-        "button_label": "VER MAIS",
-        "padding_top": 0,
-        "padding_bottom": 15,
-        "reset_spacing": true
-      },
       "blocks": {
         "collection_gw7XPN": {
           "settings": {
@@ -1436,9 +1220,28 @@
       "block_order": [
         "collection_gw7XPN",
         "collection_DUa6Xx"
-      ]
+      ],
+      "disabled": true,
+      "settings": {
+        "section_width": "fluid_container",
+        "display_mode": "grid",
+        "items_to_show": 24,
+        "items_per_row": 5,
+        "column_gap": 30,
+        "button_label": "VER MAIS",
+        "padding_top": 0,
+        "padding_bottom": 15,
+        "reset_spacing": true
+      }
     },
     "collection_tab_rUdcr6": {
+      "blocks": {
+        "collection_NqMAWp": {
+          "settings": {
+            "collection_title": "Calçados de Pesca - Envio Full"
+          }
+        }
+      },
       "disabled": true,
       "settings": {
         "section_width": "fluid_container",
@@ -1447,23 +1250,10 @@
         "header_alignment": "center",
         "horizontal_tab_style": "underline",
         "items_to_show": 24,
-        "items_per_row": 5,
-        "autoplay": false,
-        "reveal": false
-      },
-      "blocks": {
-        "collection_NqMAWp": {
-          "name": "Calçados de Pesca - Envio Full",
-          "settings": {
-            "collection_title": "Calçados de Pesca - Envio Full"
-          }
-        }
-      },
-      "name": "Calçados de Pesca - Envio Full"
+        "items_per_row": 5
+      }
     },
     "collection_list_LNdi9y": {
-      "disabled": false,
-      "settings": {},
       "blocks": {
         "collection_w9KEMn": {
           "disabled": true,
@@ -1474,7 +1264,6 @@
         "collection_cYwLhn": {
           "type": "collection",
           "name": "Caixas",
-          "disabled": false,
           "settings": {
             "collection": "carretilhas-e-molinetes",
             "collection_image": "shopify://shop_images/CARRETILHA.png",
@@ -1500,12 +1289,10 @@
         "collection_GBUYa3",
         "collection_zwPQwE",
         "collection_D4egcd"
-      ]
+      ],
+      "settings": {}
     },
     "shopable_video_Ewz3gp": {
-      "settings": {
-        "items_per_row": 5
-      },
       "blocks": {
         "video_PEK7xy": {
           "settings": {
@@ -1543,20 +1330,22 @@
             "local_video": "shopify://files/videos/27.mp4"
           }
         }
+      },
+      "settings": {
+        "items_per_row": 5
       }
     },
     "icon_box_TRwJBD": {
-      "settings": {},
       "blocks": {
         "icon_box_ACjiqA": {
-          "disabled": false,
           "settings": {
             "icon_svg": "payment",
             "heading": "Parcelamento",
             "description": "<p>Folga na fatura! Parcele sua compra em até 6x sem juros no cartão de crédito.</p>"
           }
         }
-      }
+      },
+      "settings": {}
     }
   },
   "order": [
