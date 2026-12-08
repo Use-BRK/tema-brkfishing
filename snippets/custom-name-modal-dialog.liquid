@@ -49,7 +49,9 @@
     </div>
 
     <div class="cnm__form">
-      {%- if product != blank and product.variants.size > 1 -%}
+      {%- comment -%} Modo carrinho/kit: a camisa já foi escolhida; sem seletor de opção
+        (o objeto global product existe na página do produto mesmo sem ser passado). {%- endcomment -%}
+      {%- if cart_mode != true and product != blank and product.variants.size > 1 -%}
         {%- assign cnm_def_variant = product.selected_or_first_available_variant -%}
         {%- comment -%} Um seletor por OPÇÃO (Cor, Tamanho...) em vez de listar todas as combinações. {%- endcomment -%}
         {%- for option in product.options_with_values -%}

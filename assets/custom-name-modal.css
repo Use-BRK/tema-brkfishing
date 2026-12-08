@@ -2,13 +2,16 @@
  * Modal de personalização (custom-name-modal): página do produto e carrinho.
  * Markup: snippets/custom-name-modal-dialog.liquid. Comportamento: assets/custom-name-modal.js.
  * Desktop (>= 900px): prévia à esquerda, formulário à direita, rodapé fixo com o botão de compra.
- * Mobile: painel em tela cheia, prévia presa no topo enquanto o formulário rola, rodapé fixo.
+ * Mobile: painel em tela cheia, prévia e formulário rolam juntos, rodapé fixo.
  */
 custom-name-modal[hidden] { display: none; }
 
 .cnm {
+  /* identidade da loja: só estas variáveis mudam entre os temas (fishing, motors, agro) */
   --cnm-accent: #135ed1;
   --cnm-accent-soft: #eaf1fc;
+  --cnm-accent-ink: #135ed1; /* texto sobre --cnm-accent-soft */
+  --cnm-accent-ring: rgba(19, 94, 209, .15);
   --cnm-text: #111111;
   --cnm-muted: #6b7280;
   --cnm-line: #e3e6ea;
@@ -162,14 +165,16 @@ custom-name-modal[hidden] { display: none; }
 .cnm__label { display: block; margin: 12px 0 6px; font-size: 13px; font-weight: 600; color: var(--cnm-muted); }
 
 /* Chips de opção (tamanho, cor...) */
-.cnm__chips { display: flex; flex-wrap: wrap; gap: 8px; }
+/* chips dividem a largura da linha: a grade de tamanhos (PP a G2) cabe numa linha só no mobile; valores longos quebram para a linha seguinte */
+.cnm__chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .cnm__chip {
+  flex: 1 1 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 48px;
+  min-width: 38px;
   height: 44px;
-  padding: 0 14px;
+  padding: 0 8px;
   border: 1px solid var(--cnm-line);
   border-radius: 10px;
   background: #fff;
@@ -225,7 +230,7 @@ custom-name-modal[hidden] { display: none; }
   transition: border-color .15s ease, box-shadow .15s ease;
 }
 .cnm .cnm__name::placeholder { color: #9aa0a6; }
-.cnm .cnm__name:focus { outline: none; border: 1px solid var(--cnm-accent); box-shadow: 0 0 0 3px rgba(19, 94, 209, .15); }
+.cnm .cnm__name:focus { outline: none; border: 1px solid var(--cnm-accent); box-shadow: 0 0 0 3px var(--cnm-accent-ring); }
 .cnm__counter { position: absolute; right: 12px; top: 15px; font-size: 12px; color: #9aa0a6; pointer-events: none; }
 
 /* Posições */
@@ -248,7 +253,7 @@ custom-name-modal[hidden] { display: none; }
 .cnm__positions button.active {
   border-color: var(--cnm-accent);
   background: var(--cnm-accent-soft);
-  color: var(--cnm-accent);
+  color: var(--cnm-accent-ink);
   font-weight: 700;
   box-shadow: inset 0 0 0 1px var(--cnm-accent);
 }
@@ -356,11 +361,8 @@ custom-name-modal[hidden] { display: none; }
   .cnm__title { font-size: 18px; }
   .cnm__subtitle, .cnm__cart-product { font-size: 13px; }
   .cnm__body { grid-area: body; display: block; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
-  /* prévia presa no topo: o cliente vê o nome mudar enquanto digita */
+  /* prévia rola junto com o formulário */
   .cnm__preview {
-    position: sticky;
-    top: 0;
-    z-index: 2;
     padding: 10px 16px 8px;
     border-right: 0;
     border-bottom: 1px solid var(--cnm-line);
