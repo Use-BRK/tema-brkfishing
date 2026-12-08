@@ -27,7 +27,25 @@
   aria-label="{{ shop_name }}"
   {{ block.shopify_attributes }}
 >
-  {%- if logo_svg != blank -%}
+  {%- if request.page_type == 'page' and page.handle == 'links' -%}
+    {%- comment -%}
+      /pages/links: header transparente sobre fundo azul. A logo da loja tem fundo branco
+      embutido no SVG, então esta página usa a versão branca vazada (assets/logo-fishing-branco.svg).
+    {%- endcomment -%}
+    <span
+      class="header__normal-logo inline-flex align-center"
+      style="--header-logo-width: {{ logo_width }}px; --header-logo-width-mobile: {{ mobile_logo_width }}px;"
+    >
+      <img
+        src="{{ 'logo-fishing-branco.svg' | asset_url }}"
+        fetchpriority="high"
+        class="header__normal-logo"
+        width="{{ logo_width }}"
+        height="{{ logo_width | times: 757 | divided_by: 2433 }}"
+        alt="{{ shop.name | escape }}"
+      >
+    </span>
+  {%- elsif logo_svg != blank -%}
     <span
       class="header__normal-logo inline-flex align-center"
       style="--header-logo-width: {{ logo_width }}px; --header-logo-width-mobile: {{ mobile_logo_width }}px;"

@@ -61,23 +61,33 @@
     background: transparent !important;
   }
 
-  /* 4. LOGO → branco (filtro branco, independente da cor original) */
-  body.page-links .header__logo img,
-  body.page-links .header__logo svg {
-    filter: brightness(0) invert(1) !important;
+  /* 4. LOGO → branco
+        snippets/logo.liquid entrega assets/logo-fishing-branco.svg nesta página.
+        O filtro brightness/invert não é usado: a logo da loja tem fundo branco
+        embutido no SVG e o filtro transformava a imagem inteira em um retângulo branco. */
+
+  /* 4.1 SETAS DO MENU NO DESKTOP
+        assets/custom.css força display:block em todo .icon-down do menu horizontal,
+        o que exibe também a seta ">" exclusiva do mobile (.hidden-1025) ao lado da "⌄". */
+  @media (min-width: 1025px) {
+    body.page-links .header .horizontal-list > .level0 > menu-item .icon-down.hidden-1025 {
+      display: none !important;
+    }
   }
 
-  /* 5. ÍCONES E TEXTO DO HEADER → brancos */
-  body.page-links .header .header-color,
-  body.page-links .header .heading-color,
-  body.page-links .header .header-icon,
-  body.page-links .header a,
-  body.page-links .header button,
+  /* 5. ÍCONES E TEXTO DO HEADER → brancos
+        Exclui o conteúdo do .submenu (mega menu/dropdown): o painel tem fundo branco
+        (regra 14) e precisa manter as cores escuras do tema para o texto ficar legível. */
+  body.page-links .header .header-color:not(.submenu *),
+  body.page-links .header .heading-color:not(.submenu *),
+  body.page-links .header .header-icon:not(.submenu *),
+  body.page-links .header a:not(.submenu *),
+  body.page-links .header button:not(.submenu *),
   body.page-links .header .nav-toggle {
     color: #ffffff !important;
     --color-heading: #ffffff;
   }
-  body.page-links .header svg {
+  body.page-links .header svg:not(.submenu *) {
     color: #ffffff !important;
     fill: currentColor !important;
   }
@@ -207,5 +217,24 @@
     background: #ffffff !important;
     background-color: #ffffff !important;
     background-image: none !important;
+  }
+
+  /* 15. Submenus dentro da navegação mobile: mesmo fundo escuro do menu e texto branco,
+         em vez do painel branco usado no mega menu do desktop. */
+  @media (max-width: 1024.98px) {
+    body.page-links .header nav.navigation.mobile .submenu.gradient,
+    body.page-links .header nav.navigation.mobile .sub-children-menu {
+      --gradient-background: #0a2444 !important;
+      background: #0a2444 !important;
+      background-color: #0a2444 !important;
+    }
+    body.page-links .header nav.navigation.mobile .submenu,
+    body.page-links .header nav.navigation.mobile .submenu :is(a, span, button, back-menu, menu-item, open-children-toggle),
+    body.page-links .header nav.navigation.mobile .submenu svg {
+      color: #ffffff !important;
+    }
+    body.page-links .header nav.navigation.mobile .submenu [class*="border"] {
+      border-color: rgba(255, 255, 255, 0.15) !important;
+    }
   }
 </style>
