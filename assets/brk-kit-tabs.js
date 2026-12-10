@@ -62,6 +62,7 @@
       this.addBtn.addEventListener("click", () => this.addToCart());
 
       this.setTab(d.startTab === "kit" ? "kit" : "single");
+      this._animate = true;
     }
 
     setTab(name) {
@@ -156,9 +157,37 @@
       }
     }
 
-    setOpen(slot, open) {
-      slot.el.classList.toggle("is-open", open);
-      slot.el.querySelector("[data-toggle]").setAttribute("aria-expanded", open ? "true" : "false");
+    // Abre/fecha o card animando a altura nos dois sentidos.
+    setOpen(slot, open, animate = this._animate) {
+      const el = slot.el;
+      el.querySelector("[data-toggle]").setAttribute("aria-expanded", open ? "true" : "false");
+      if (el.classList.contains("is-open") === open) return; // já está indo (ou foi) para esse estado
+      const body = el.querySelector("[data-body]");
+      const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (slot.anim) slot.anim.cancel();
+      if (!animate || reduce || !body.animate) {
+        el.classList.toggle("is-open", open);
+        return;
+      }
+      el.classList.add("is-animating");
+      const from = el.classList.contains("is-open") ? body.offsetHeight : 0;
+      el.classList.toggle("is-open", open);
+      const to = open ? body.scrollHeight : 0;
+      const anim = body.animate(
+        [
+          { height: `${from}px`, opacity: open ? 0 : 1 },
+          { height: `${to}px`, opacity: open ? 1 : 0 },
+        ],
+        { duration: 380, easing: "cubic-bezier(.4, 0, .2, 1)" }
+      );
+      slot.anim = anim;
+      const done = () => {
+        if (slot.anim !== anim) return;
+        slot.anim = null;
+        el.classList.remove("is-animating");
+      };
+      anim.onfinish = done;
+      anim.oncancel = done;
     }
 
     showPreview(slot, product) {

@@ -5,7 +5,15 @@
   --kit-bg: #f4f7fb;
   display: block;
   margin: -6px 0 18px;
+  font-family: var(--body-font, inherit);
 }
+.brk-kit__tab,
+.brk-kit__slot-label,
+.brk-kit__preview-tag,
+.brk-kit__more,
+.brk-kit__total,
+.brk-kit__tab-badge { font-family: var(--heading-font, inherit); }
+.brk-kit .brk-kit__add.btn { font-family: var(--btn-font, inherit); }
 .brk-kit-hidden { display: none !important; }
 
 /* Abas */
@@ -23,7 +31,6 @@
   border-radius: 8px 8px 0 0;
   background: #fff;
   color: #5b6573;
-  font-family: inherit;
   font-size: 15px;
   font-weight: 700;
   font-style: normal;
@@ -106,7 +113,6 @@
 .brk-kit__slot-label {
   font-size: 11px;
   font-weight: 800;
-  font-style: italic;
   text-transform: uppercase;
   letter-spacing: .04em;
   color: var(--kit-accent);
@@ -143,26 +149,29 @@
 .brk-kit__slot:not(.is-open):has(.brk-kit__remove) .brk-kit__slot-head { padding-right: 60px; }
 .brk-kit__remove:hover { background: #fde8e8; color: #c0392b; }
 
-/* Corpo do card: vitrine + preview */
+/* Corpo do card: vitrine + preview. Altura animada pelo JS (abrir e fechar). */
 .brk-kit__slot-body {
-  display: grid;
+  display: none;
   grid-template-columns: 1fr 112px;
-  grid-template-rows: 0fr;
   gap: 0 10px;
-  padding: 0 10px;
+  padding: 2px 10px 0;
   overflow: hidden;
-  opacity: 0;
-  transition: grid-template-rows .4s ease, padding-bottom .4s ease, opacity .3s ease;
 }
-.brk-kit__slot-body > * { min-height: 0; }
-.brk-kit__slot.is-open .brk-kit__slot-body {
-  grid-template-rows: 1fr;
-  padding-bottom: 10px;
-  opacity: 1;
+.brk-kit__slot.is-open .brk-kit__slot-body,
+.brk-kit__slot.is-animating .brk-kit__slot-body { display: grid; }
+.brk-kit__slot-body > * { margin-bottom: 10px; }
+/* estampa escolhida: preview em destaque antes do card fechar (contorno por dentro, não corta) */
+.brk-kit__preview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border: 2px solid transparent;
+  border-radius: inherit;
+  pointer-events: none;
+  transition: border-color .25s ease;
 }
-/* estampa escolhida: preview em destaque antes do card fechar */
-.brk-kit__preview img { transition: transform .35s ease; }
-.brk-kit__slot.is-picked .brk-kit__preview { box-shadow: 0 0 0 2px var(--kit-accent); }
+.brk-kit__slot.is-picked .brk-kit__preview::after { border-color: var(--kit-accent); }
 .brk-kit__slot.is-picked .brk-kit__preview img { animation: brk-kit-pop .45s ease; }
 @keyframes brk-kit-pop {
   0% { transform: scale(.92); opacity: .4; }
@@ -170,7 +179,7 @@
   100% { transform: scale(1); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .brk-kit__slot-body, .brk-kit__preview img { transition: none; animation: none !important; }
+  .brk-kit__preview img { animation: none !important; }
 }
 .brk-kit__grid {
   display: grid;
@@ -187,11 +196,11 @@
   background: #eef2f7;
   overflow: hidden;
   cursor: pointer;
-  transition: border-color .15s, transform .15s;
+  transition: border-color .15s, box-shadow .15s;
 }
 .brk-kit__item img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.brk-kit__item:hover { border-color: var(--kit-dark); transform: translateY(-1px); }
-.brk-kit__item.is-selected { border: 2px solid var(--kit-accent); box-shadow: 0 0 0 2px rgba(19, 94, 209, .2); }
+.brk-kit__item:hover { border-color: var(--kit-dark); }
+.brk-kit__item.is-selected { border-color: var(--kit-accent); outline: 2px solid var(--kit-accent); outline-offset: -3px; }
 .brk-kit__item.is-selected::after {
   content: "";
   position: absolute;
@@ -235,7 +244,6 @@
   color: #fff;
   font-size: 10px;
   font-weight: 800;
-  font-style: italic;
   text-transform: uppercase;
 }
 
@@ -254,7 +262,6 @@
   color: var(--kit-accent);
   font-size: 13px;
   font-weight: 800;
-  font-style: italic;
   text-transform: uppercase;
   cursor: pointer;
 }
@@ -316,7 +323,7 @@
 @media (max-width: 480px) {
   .brk-kit__tab { font-size: 13px; padding: 12px 6px 10px; }
   .brk-kit__panel { padding: 12px 8px; }
-  .brk-kit__slot-body { grid-template-columns: 1fr 104px; gap: 0 8px; padding: 0 8px; }
-  .brk-kit__slot.is-open .brk-kit__slot-body { padding-bottom: 8px; }
+  .brk-kit__slot-body { grid-template-columns: 1fr 104px; gap: 0 8px; padding: 2px 8px 0; }
+  .brk-kit__slot-body > * { margin-bottom: 8px; }
   .brk-kit__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 }
