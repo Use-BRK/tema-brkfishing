@@ -1,0 +1,152 @@
+{%- comment -%}
+  BRK — Abas "Compre uma" × "Monte seu kit" na PDP (bloco kit_tabs do main-product).
+  - "Compre uma": mostra o bloco de compra normal (buy_buttons) do produto.
+  - "Monte seu kit": cards (um por item do kit) com a vitrine da coleção escolhida + preview à direita.
+    O card fecha ao escolher e abre o próximo vazio; botão "+" adiciona mais um item.
+  Vai ao carrinho com a property _kit (texto do setting kit_property).
+  Recebe: product, block
+{%- endcomment -%}
+{%- liquid
+  assign st = block.settings
+  assign kit_collection = st.collection
+  assign default_slots = st.default_slots | default: 3
+  assign max_slots = st.max_slots | default: 10
+  if max_slots < default_slots
+    assign max_slots = default_slots
+  endif
+  assign start_tab = st.start_tab | default: 'single'
+-%}
+{%- if kit_collection != blank and kit_collection.products_count > 0 -%}
+  {{ 'brk-kit-tabs.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'brk-kit-tabs.js' | asset_url }}" defer></script>
+
+  <brk-kit-tabs
+    class="brk-kit"
+    data-default-slots="{{ default_slots }}"
+    data-max-slots="{{ max_slots }}"
+    data-start-tab="{{ start_tab }}"
+    data-preselect="{{ st.preselect_current }}"
+    data-current-id="{{ product.id }}"
+    data-slot-label="{{ st.slot_label | escape }}"
+    data-kit-property="{{ st.kit_property | escape }}"
+    data-choose-label="{{ st.choose_label | escape }}"
+    data-change-label="{{ st.change_label | escape }}"
+    data-pending-label="{{ st.pending_label | escape }}"
+    data-add-label="{{ st.add_label | escape }}"
+    data-added-label="{{ st.added_label | escape }}"
+    data-money-format="{{ shop.money_format | escape }}"
+    data-kit-discount="{{ st.kit_discount | default: 0 | times: 100 | round }}"
+    data-kit-min="{{ st.kit_min | default: 1 }}"
+    data-close-delay="900"
+    data-unit-label="{{ st.unit_label | escape }}"
+    data-save-label="{{ st.save_label | escape }}"
+    style="--kit-accent: {{ st.accent_color }}; --kit-dark: {{ st.dark_color }}; --kit-bg: {{ st.panel_bg }};"
+    {{ block.shopify_attributes }}
+  >
+    <div class="brk-kit__tabs" role="tablist">
+      <button type="button" class="brk-kit__tab" role="tab" data-tab="single" aria-selected="false">
+        {%- if st.single_badge != blank -%}<span class="brk-kit__tab-badge">{{ st.single_badge }}</span>{%- endif -%}
+        {{ st.single_label }}
+      </button>
+      <button type="button" class="brk-kit__tab" role="tab" data-tab="kit" aria-selected="false">
+        {%- if st.kit_badge != blank -%}<span class="brk-kit__tab-badge">{{ st.kit_badge }}</span>{%- endif -%}
+        {{ st.kit_label }}
+      </button>
+    </div>
+
+    <div class="brk-kit__single" data-panel="single" hidden>
+      <div class="product-detail__price">
+        {%- render 'price', scope: 'detail', product: product, class: 'price-large', show_badges: false, inline_installment: true -%}
+      </div>
+    </div>
+
+    <div class="brk-kit__panel" data-panel="kit" hidden>
+      {%- if st.intro != blank -%}<div class="brk-kit__intro">{{ st.intro }}</div>{%- endif -%}
+
+      <div class="brk-kit__slots" data-slots></div>
+
+      <button type="button" class="brk-kit__more" data-more>
+        <span class="brk-kit__more-icon" aria-hidden="true">+</span>
+        <span>{{ st.more_label }}</span>
+      </button>
+
+      <div class="brk-kit__footer">
+        <div class="brk-kit__summary">
+          <span class="brk-kit__count">
+            <span data-count></span>
+            <span class="brk-kit__unit" data-unit></span>
+          </span>
+          <span class="brk-kit__prices">
+            <s class="brk-kit__compare" data-compare></s>
+            <span class="brk-kit__total" data-total></span>
+          </span>
+        </div>
+        <p class="brk-kit__save" data-save hidden></p>
+        <button type="button" class="brk-kit__add btn btn-primary w-full" data-add disabled>
+          <svg class="brk-kit__add-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span data-add-text>{{ st.add_label }}</span>
+        </button>
+        <p class="brk-kit__error" data-error hidden></p>
+      </div>
+
+      {%- comment -%} Modelo do card (clonado pelo JS para cada item do kit) {%- endcomment -%}
+      <template data-slot-template>
+        <div class="brk-kit__slot" data-slot>
+          <button type="button" class="brk-kit__slot-head" data-toggle aria-expanded="true">
+            <span class="brk-kit__slot-thumb" data-head-thumb></span>
+            <span class="brk-kit__slot-text">
+              <span class="brk-kit__slot-label" data-label></span>
+              <span class="brk-kit__slot-name" data-name></span>
+            </span>
+            <span class="brk-kit__slot-action" data-action></span>
+            <svg class="brk-kit__chev" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          </button>
+          <span class="brk-kit__remove" role="button" tabindex="0" data-remove aria-label="Remover">&times;</span>
+          <div class="brk-kit__slot-body" data-body>
+            <div class="brk-kit__grid" data-grid></div>
+            <div class="brk-kit__preview" data-preview>
+              <span class="brk-kit__preview-tag" data-label></span>
+              <img alt="" loading="lazy" data-preview-img>
+            </div>
+          </div>
+        </div>
+      </template>
+
+      <script type="application/json" data-kit-products>
+        [
+          {%- assign kit_count = 0 -%}
+          {%- for p in kit_collection.products limit: 50 -%}
+            {%- assign v = p.selected_or_first_available_variant -%}
+            {%- unless v.available -%}{%- continue -%}{%- endunless -%}
+            {%- liquid
+              assign short = p.title
+              if st.name_remove != blank
+                assign short = short | remove: st.name_remove
+              endif
+              if st.name_cut != blank
+                assign short = short | split: st.name_cut | first
+              endif
+              assign kit_image = p.featured_image
+              if st.image_position > 1 and p.images.size >= st.image_position
+                assign img_index = st.image_position | minus: 1
+                assign kit_image = p.images[img_index]
+              endif
+            -%}
+            {%- if kit_count > 0 -%},{%- endif -%}
+            {%- assign kit_count = kit_count | plus: 1 -%}
+            {
+              "id": {{ p.id }},
+              "variant": {{ v.id }},
+              "title": {{ short | strip | json }},
+              "price": {{ v.price }},
+              "thumb": {{ kit_image | image_url: width: 160 | json }},
+              "image": {{ kit_image | image_url: width: 600 | json }}
+            }
+          {%- endfor -%}
+        ]
+      </script>
+    </div>
+  </brk-kit-tabs>
+{%- endif -%}

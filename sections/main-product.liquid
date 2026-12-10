@@ -263,6 +263,8 @@
         {%- case block.type -%}
           {%- when 'custom_name_button' -%}
             {% render 'custom-name-button', product: product, block: block %}
+          {%- when 'kit_tabs' -%}
+            {% render 'brk-kit-tabs', product: product, block: block %}
           {%- when 'whatsapp_cta' -%}
             {% render 'product-whatsapp-cta', product: product, block: block %}
           {%- when 'title' -%}
@@ -2483,6 +2485,49 @@
       "limit": 1,
       "settings": [
         { "type": "checkbox", "id": "show_promo2", "label": "Mostrar quadro da promo 2ª peça", "info": "Textos em Configurações do tema > Promo 2ª peça.", "default": true }
+      ]
+    },
+    {
+      "type": "kit_tabs",
+      "name": "Abas: kit / unidade",
+      "limit": 1,
+      "settings": [
+        { "type": "paragraph", "content": "Coloque logo acima do bloco Botões de compra. A aba Compre uma mostra a compra normal; Monte seu kit esconde ela e mostra os cards." },
+        { "type": "collection", "id": "collection", "label": "Coleção do kit", "info": "Produtos (disponíveis) que aparecem na vitrine dos cards." },
+        { "type": "select", "id": "start_tab", "label": "Aba aberta ao carregar", "default": "kit", "options": [
+          { "value": "single", "label": "Compre uma" },
+          { "value": "kit", "label": "Monte seu kit" }
+        ] },
+        { "type": "text", "id": "single_label", "label": "Aba 1: texto", "default": "Compre uma" },
+        { "type": "text", "id": "single_badge", "label": "Aba 1: selo (opcional)" },
+        { "type": "text", "id": "kit_label", "label": "Aba 2: texto", "default": "Monte seu kit" },
+        { "type": "text", "id": "kit_badge", "label": "Aba 2: selo (opcional)", "default": "+ Estampas" },
+        { "type": "richtext", "id": "intro", "label": "Texto de introdução", "default": "<p>Escolha uma estampa para cada máscara e depois clique em <strong>Adicionar kit à sacola</strong>.</p>" },
+        { "type": "header", "content": "Cards" },
+        { "type": "range", "id": "default_slots", "label": "Cards padrão", "min": 1, "max": 6, "step": 1, "default": 3 },
+        { "type": "range", "id": "max_slots", "label": "Máximo de cards", "min": 2, "max": 20, "step": 1, "default": 10 },
+        { "type": "checkbox", "id": "preselect_current", "label": "Card 1 já vem com o produto da página", "default": true },
+        { "type": "text", "id": "slot_label", "label": "Nome do card", "default": "Máscara", "info": "Vira Máscara 1, Máscara 2…" },
+        { "type": "text", "id": "choose_label", "label": "Texto do card vazio", "default": "Escolha a estampa" },
+        { "type": "text", "id": "change_label", "label": "Texto para trocar", "default": "Trocar" },
+        { "type": "text", "id": "more_label", "label": "Botão de adicionar card", "default": "Adicionar mais uma" },
+        { "type": "range", "id": "image_position", "label": "Foto usada na vitrine (posição na galeria)", "min": 1, "max": 6, "step": 1, "default": 1 },
+        { "type": "text", "id": "name_remove", "label": "Tirar do nome do produto", "default": "Máscara Face Funny ", "info": "Encurta o nome no card." },
+        { "type": "text", "id": "name_cut", "label": "Cortar o nome a partir de", "default": " Preta com" },
+        { "type": "header", "content": "Preço do kit" },
+        { "type": "number", "id": "kit_discount", "label": "Desconto por item no kit (R$)", "default": 5, "info": "Só mostra o preço. O desconto de verdade é o automático da Shopify (KIT FACE FUNNY): os dois têm que bater." },
+        { "type": "number", "id": "kit_min", "label": "Mínimo de itens para o desconto", "default": 3 },
+        { "type": "text", "id": "unit_label", "label": "Texto do preço por item", "default": "[preco] cada" },
+        { "type": "text", "id": "save_label", "label": "Texto da economia", "default": "Você economiza [valor] no kit" },
+        { "type": "header", "content": "Botão e carrinho" },
+        { "type": "text", "id": "pending_label", "label": "Botão enquanto falta escolher", "default": "Escolha mais [n] estampa(s)", "info": "[n] = quantas faltam." },
+        { "type": "text", "id": "add_label", "label": "Botão de adicionar", "default": "Adicionar kit à sacola" },
+        { "type": "text", "id": "added_label", "label": "Botão depois de adicionar", "default": "Kit adicionado!" },
+        { "type": "text", "id": "kit_property", "label": "Nome do kit no pedido", "default": "Kit Face Funny", "info": "Vai na property _kit de cada item (identifica os itens do kit no pedido)." },
+        { "type": "header", "content": "Cores" },
+        { "type": "color", "id": "accent_color", "label": "Destaque", "default": "#135ed1" },
+        { "type": "color", "id": "dark_color", "label": "Borda / selo", "default": "#0d1b2a" },
+        { "type": "color", "id": "panel_bg", "label": "Fundo do painel", "default": "#f4f7fb" }
       ]
     },
     {
