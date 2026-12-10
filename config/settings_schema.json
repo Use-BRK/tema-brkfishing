@@ -2052,5 +2052,29 @@
       { "type": "inline_richtext", "id": "promo2_cart_total", "label": "Com par (economia)", "info": "[economia].", "default": "Você economizou <strong>[economia]</strong>" },
       { "type": "inline_richtext", "id": "promo2_cart_unlock", "label": "Animação ao fechar o par", "info": "Aparece por ~2s quando o cliente adiciona a 2ª peça e depois troca para a economia. [percent]. Vazio = sem animação.", "default": "🎉 <strong>[percent] OFF</strong> desbloqueado!" }
     ]
+  },
+  {
+    "name": "Promo % OFF",
+    "settings": [
+      { "type": "paragraph", "content": "Mostra o preço já com o desconto (De riscado + Por) nos produtos das coleções abaixo. O desconto real é o automático da Shopify: configure os dois com o mesmo %." },
+      { "type": "checkbox", "id": "pct_enable", "label": "Ativar vitrine do desconto", "default": false },
+      { "type": "range", "id": "pct_percent", "label": "Desconto", "min": 1, "max": 70, "step": 1, "unit": "%", "default": 12 },
+      { "type": "collection_list", "id": "pct_collections", "label": "Coleções com desconto", "limit": 25 },
+      { "type": "collection_list", "id": "pct_exclude", "label": "Coleções excluídas", "info": "Produto que está em alguma delas nunca entra.", "limit": 10 },
+      { "type": "text", "id": "pct_exclude_types", "label": "Tipos de produto excluídos", "info": "Separados por vírgula (ex.: Kit).", "default": "Kit" }
+    ]
+  },
+  {
+    "name": "Promo no menu",
+    "settings": [
+      { "type": "paragraph", "content": "Item fixo no início do menu (desktop e mobile), sem precisar mexer na Navegação. Ex.: 12.12." },
+      { "type": "checkbox", "id": "promo_menu_enable", "label": "Mostrar item no menu", "default": false },
+      { "type": "text", "id": "promo_menu_text", "label": "Texto", "default": "🔥 12.12" },
+      { "type": "url", "id": "promo_menu_link", "label": "Link" },
+      { "type": "text", "id": "promo_menu_label", "label": "Balão", "info": "Vazio = sem balão.", "default": "12% OFF" },
+      { "type": "color", "id": "promo_menu_label_bg", "label": "Fundo do balão", "default": "#0a3fd6" },
+      { "type": "color", "id": "promo_menu_label_color", "label": "Texto do balão", "default": "#ffffff" }
+    ]
   }
+
 ]

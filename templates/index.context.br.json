@@ -13,6 +13,141 @@
     "market": "br"
   },
   "sections": {
+    "brk_cards_1212": {
+      "type": "brk-collection-cards",
+      "blocks": {
+        "card_master": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "camisas-master",
+            "photo_product": "camisa-de-pesca-brk-azul-bandeira-do-brasil-garateia-com-protecao-uv50",
+            "photo_index": 1,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 30,
+            "title": "Master",
+            "tag": "",
+            "link": ""
+          }
+        },
+        "card_hybrid": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "camisas-hybrid",
+            "photo_product": "camisa-de-pesca-feminina-brk-com-luva-e-capuz-hybrid-mapa-brasil-com-protecao-solar-uv50",
+            "photo_index": 1,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 35,
+            "title": "Hybrid",
+            "tag": "",
+            "link": ""
+          }
+        },
+        "card_fusionx": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "fusion-filtradas-por-mais-recente",
+            "photo_product": "camisa-fusionx-brasil-azul-com-protecao-uv50",
+            "photo_index": 1,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 35,
+            "title": "FusionX",
+            "tag": "",
+            "link": ""
+          }
+        },
+        "card_armorx": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "fusion-filtradas-por-mais-recente-copy",
+            "photo_product": "camisa-armorx-feminina-brk-fishing-rosa-lisa-com-protecao-solar-uv50",
+            "photo_index": 1,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 40,
+            "title": "ArmorX",
+            "tag": "",
+            "link": ""
+          }
+        },
+        "card_verao": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "segunda-pele",
+            "photo_product": "",
+            "photo_index": 1,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 35,
+            "title": "Verão 2027",
+            "tag": "",
+            "link": "",
+            "image": "shopify://shop_images/verao-segunda-pele-card-masc.jpg"
+          }
+        },
+        "card_adventure": {
+          "type": "collection_card",
+          "settings": {
+            "collection": "camisas-adventure",
+            "photo_product": "camisa-work-verde-escuro-com-protecao-uv50",
+            "photo_index": 2,
+            "zoom": 100,
+            "focus_x": 50,
+            "focus_y": 35,
+            "title": "Adventure",
+            "tag": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "card_master",
+        "card_armorx",
+        "card_hybrid",
+        "card_fusionx",
+        "card_verao",
+        "card_adventure"
+      ],
+      "settings": {
+        "anchor": "doze",
+        "eyebrow": "BRK apresenta 12.12",
+        "title": "12% OFF <em>+ frete grátis</em>",
+        "subtitle": "Em todas as camisas com proteção UV50+",
+        "chips": "",
+        "head_style": "hero",
+        "default_tag": "",
+        "cta": "Aproveitar",
+        "link_sort": "best-selling",
+        "note": "",
+        "layout": "carousel",
+        "columns_mobile": "2",
+        "height_mobile_grid": 34,
+        "columns_desktop": 4,
+        "mobile_card_width": 72,
+        "full_width": true,
+        "height_desktop": 60,
+        "height_mobile": 50,
+        "radius": 6,
+        "gap": 10,
+        "fill_link": "",
+        "fill_bg": "#0b2a9e",
+        "decor": "doze",
+        "decor_pines": true,
+        "decor_lights": true,
+        "decor_snow": true,
+        "decor_balls": false,
+        "bg_image_opacity": 60,
+        "bg_color": "#0b2a9e",
+        "text_color": "#ffffff",
+        "accent_color": "#0a3fd6",
+        "cream_color": "#4f9bff",
+        "padding_top": 72,
+        "padding_bottom": 36,
+        "decor_watermark": "12/12"
+      }
+    },
     "brk_collection_cards": {
       "type": "brk-collection-cards",
       "blocks": {
@@ -1350,6 +1485,7 @@
   },
   "order": [
     "slideshow_8KKtNU",
+    "brk_cards_1212",
     "brk_collection_cards",
     "collection_tab_LtRtt",
     "brk_hotspot_elements",
