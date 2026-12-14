@@ -1306,7 +1306,7 @@
         "slider_item_y6MjK": {
           "type": "slider_item",
           "name": "Black Friday",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-bd6a03b26762e23afb22dea0aead61c5": null,
             "image": "shopify://shop_images/DESKTOP_1_943c4713-5ca5-4a6b-b8d4-2b4fb40e5dbd.png",
@@ -1342,7 +1342,7 @@
         },
         "slider_item_gJk6p": {
           "type": "slider_item",
-          "disabled": true,
+          "disabled": false,
           "name": "Verão BRK",
           "settings": {
             "header-db08d85a509781d697c72f756fc18ced": null,
@@ -1379,7 +1379,7 @@
         },
         "slider_item_PiP3V": {
           "type": "slider_item",
-          "disabled": true,
+          "disabled": false,
           "name": "ArmorX",
           "settings": {
             "header-dcea05fc33d9a7de4bc77e6d9cafee32": null,
@@ -1416,7 +1416,7 @@
         },
         "slider_item_MzKCV": {
           "type": "slider_item",
-          "disabled": true,
+          "disabled": false,
           "name": "Amazon",
           "settings": {
             "header-cda3cff2178298d1b60b4279e4166f07": null,
