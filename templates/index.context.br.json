@@ -409,7 +409,7 @@
     },
     "brk_hotspot_elements": {
       "type": "brk-hotspot-image",
-      "disabled": true,
+      "disabled": false,
       "settings": {
         "paragraph-79ba845dd3f35d10a4b3babb4e029836": null,
         "header-3f414ec6a13ee684194397b620594e53": null,
