@@ -95,7 +95,7 @@
     },
     "brk_cards_1212": {
       "type": "brk-collection-cards",
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "paragraph-8f6ce09c20c848d4c18f4f488f503007": null,
         "anchor": "doze",
