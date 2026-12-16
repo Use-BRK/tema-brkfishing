@@ -9,8 +9,8 @@
  */
 {
   "current": {
-    "pct_enable": false,
-    "pct_percent": 12,
+    "pct_enable": true,
+    "pct_percent": 10,
     "pct_collections": [
       "camisas-master",
       "camisas-hybrid",
@@ -21,11 +21,11 @@
     ],
     "pct_exclude": [],
     "pct_exclude_types": "Kit",
-    "promo_menu_enable": false,
-    "promo_menu_text": "🔥 12.12",
-    "promo_menu_link": "/pages/12-12",
-    "promo_menu_label": "12% OFF",
-    "promo_menu_label_bg": "#0a3fd6",
+    "promo_menu_enable": true,
+    "promo_menu_text": "🎁 Especial de Natal",
+    "promo_menu_link": "/pages/especial-de-natal",
+    "promo_menu_label": "10% OFF",
+    "promo_menu_label_bg": "#a8101a",
     "promo_menu_label_color": "#ffffff",
     "purchase_code": "09e4bafd-a4bc-4423-91bc-db7568d0d674",
     "favicon": "shopify://shop_images/flaticon.png",
@@ -84,7 +84,7 @@
     "show_message_when_remove": false,
     "action_after_add_cart": "open_drawer",
     "show_on_minicart_cart_page": false,
-    "free_shipping_minimum": "299",
+    "free_shipping_minimum": "199",
     "show_duration_on_minicart_cart_page": false,
     "enable_cart_note": false,
     "enable_discount_code": false,

@@ -95,20 +95,18 @@
     },
     "brk_cards_1212": {
       "type": "brk-collection-cards",
-      "disabled": true,
+      "disabled": false,
       "settings": {
-        "paragraph-e5fd611f79aa95681623a6ada130df18": null,
-        "anchor": "doze",
-        "eyebrow": "BRK apresenta 12.12",
-        "title": "12% OFF <em>+ frete grátis</em>",
+        "anchor": "natal",
+        "eyebrow": "Especial de Natal BRK",
+        "title": "Seu Natal com <em>10% OFF</em>",
         "subtitle": "Em todas as camisas com proteção UV50+",
-        "chips": "",
+        "chips": "Frete grátis acima de R$199",
         "head_style": "hero",
         "default_tag": "",
         "cta": "Aproveitar",
         "link_sort": "best-selling",
-        "note": "",
-        "header-22ef139dea1e0dbd7c14ee8d62307d16": null,
+        "note": "Desconto aplicado automaticamente no carrinho.",
         "layout": "carousel",
         "columns_mobile": "2",
         "height_mobile_grid": 34,
@@ -119,29 +117,25 @@
         "height_mobile": 50,
         "radius": 6,
         "gap": 10,
-        "header-35833c462e4871b10abf1938798d0e06": null,
-        "fill_image": null,
         "fill_link": "",
-        "fill_bg": "#0b2a9e",
-        "header-2ed62ebdb0643cf758695cdb88966def": null,
-        "decor": "doze",
-        "paragraph-12ea0bebe473145c29d3b0ab8d9e33c1": null,
+        "fill_bg": "#0b2a6b",
+        "decor": "natal",
         "decor_pines": true,
         "decor_lights": true,
         "decor_snow": true,
-        "decor_balls": false,
+        "decor_balls": true,
         "decor_watermark": "12/12",
         "decor_slash_height": 120,
         "decor_slash_height_mobile": 70,
-        "bg_image": null,
         "bg_image_opacity": 60,
-        "header-ad3caa00dd8be2cd4e72724716c38cc6": null,
-        "bg_color": "#0b2a9e",
-        "text_color": "#ffffff",
-        "accent_color": "#0a3fd6",
-        "cream_color": "#4f9bff",
+        "bg_color": "#0b2a6b",
+        "text_color": "#f7f1e1",
+        "accent_color": "#071c4a",
+        "cream_color": "#d9b45a",
         "padding_top": 72,
-        "padding_bottom": 36
+        "padding_bottom": 36,
+        "decor_glow": "#3f6fd8",
+        "decor_shade": "#04102e"
       },
       "blocks": {
         "card_master": {
@@ -1306,7 +1300,7 @@
         "slider_item_y6MjK": {
           "type": "slider_item",
           "name": "Black Friday",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-b1edc5fec85127a69d912d67743eb6d4": null,
             "image": "shopify://shop_images/deskfaunny.webp",
@@ -1343,7 +1337,7 @@
         "slider_item_gJk6p": {
           "type": "slider_item",
           "name": "Verão BRK",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-6f6c7a1f19a1f32093d3c032fdfe50ef": null,
             "image": "shopify://shop_images/BannerDesk.gif",
@@ -1380,7 +1374,7 @@
         "slider_item_PiP3V": {
           "type": "slider_item",
           "name": "ArmorX",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-e526dc95f3c55c003a9e76636d566553": null,
             "image": "shopify://shop_images/DeskCampeas.png",
@@ -1417,7 +1411,7 @@
         "slider_item_MzKCV": {
           "type": "slider_item",
           "name": "Amazon",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-194c25990af5006acbb2881b381f0c2d": null,
             "image": "shopify://shop_images/DeskAmazon.png",
@@ -1453,15 +1447,15 @@
         },
         "slider_item_tMEw9": {
           "type": "slider_item",
-          "disabled": true,
-          "name": "Bonés",
+          "disabled": false,
+          "name": "Especial de Natal",
           "settings": {
             "header-eecabe21a32ae694adefa2a7ce2cc228": null,
-            "image": "shopify://shop_images/DeskBones.png",
-            "image_mobile": "shopify://shop_images/MobileBones.png",
+            "image": "shopify://shop_images/natal-10off-fishing-desktop.jpg",
+            "image_mobile": "shopify://shop_images/natal-10off-fishing-mobile.jpg",
             "local_video": null,
             "overlay_opacity": 0,
-            "link_banner": "shopify://collections/bones-de-pesca-vestuario-e-acessorios",
+            "link_banner": "shopify://pages/especial-de-natal",
             "header-45da77517df53b641345d117d1f6f542": null,
             "slider_effect": "effect_fadeinup",
             "subheading": "",
@@ -1490,11 +1484,11 @@
         }
       },
       "block_order": [
+        "slider_item_tMEw9",
         "slider_item_y6MjK",
         "slider_item_gJk6p",
         "slider_item_PiP3V",
-        "slider_item_MzKCV",
-        "slider_item_tMEw9"
+        "slider_item_MzKCV"
       ]
     },
     "collection_list_VmEYkJ": {
