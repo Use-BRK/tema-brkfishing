@@ -342,6 +342,9 @@
 {% include 'store-credit-launcher' %}
   {%- comment -%} Cálculo de frete: marca o grupo do teste A/B no carrinho e, com a calculadora ligada, carrega o visual e as regras da calculadora do produto. {%- endcomment -%}
   {%- render 'brk-ab-frete' -%}
+  {%- unless settings.show_estimate_shipping_rates -%}
+    <style>.shopify-app-block:has(#formKokfyShipping) { display: none !important; }</style>
+  {%- endunless -%}
   {%- if template.name == 'product' and settings.show_estimate_shipping_rates -%}
     {%- render 'brk-frete-produto', product: product -%}
   {%- endif -%}
