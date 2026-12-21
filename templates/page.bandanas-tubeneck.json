@@ -27,7 +27,9 @@
               "bandana-tubeneck-brk-big-nose-preta-com-protecao-uv50",
               "bandana-tubeneck-brk-old-man-preta-com-protecao-uv50",
               "bandana-tubeneck-brk-grandpa-preta-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-facefunny.jpg",
+            "link_product": "bandana-tubeneck-brk-smoking-grandpa-preta-com-protecao-uv50"
           }
         },
         "cat_amazon": {
@@ -49,7 +51,9 @@
               "bandana-tubeneck-brk-amazon-rio-xingu-azul-com-uv50",
               "bandana-tubeneck-brk-amazon-rio-negro-preto-ocre-com-uv50",
               "bandana-tubeneck-brk-amazon-jiboia-tribal-verde-militar-com-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-amazon.jpg",
+            "link_product": "bandana-tubeneck-brk-amazon-jacare-acu-verde-militar-com-uv50"
           }
         },
         "cat_brasil": {
@@ -68,7 +72,9 @@
               "bandana-tubeneck-brk-aqui-e-o-brasil-folhagem-preta-com-protecao-uv50-1",
               "bandana-tubeneck-brk-aqui-e-o-brasil-caramelo-de-oculos-amarelo-com-protecao-uv50",
               "bandana-tubeneck-brk-aqui-e-o-brasil-onca-sombreada-azul-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-brasil.jpg",
+            "link_product": "bandana-tubeneck-brk-multifuncional-bandeira-do-brasil-com-protecao-uv50"
           }
         },
         "cat_camuflado": {
@@ -93,7 +99,9 @@
               "bandana-tubeneck-brk-camuflada-floresta-tipo-2-com-protecao-uv50",
               "bandana-tubeneck-brk-strong-fishing-preta-com-uv50",
               "bandana-tubeneck-brk-armorx-preta-estampa-camuflado-abstrato-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-camuflado.jpg",
+            "link_product": "bandana-tubeneck-brk-armorx-preta-estampa-camuflado-abstrato-com-protecao-uv50"
           }
         },
         "cat_caveira": {
@@ -112,7 +120,9 @@
               "bandana-tubeneck-brk-caveira-rabiscos-com-protecao-uv50",
               "bandana-tubeneck-brk-caveira-realista-com-protecao-uv50",
               "bandana-tubeneck-brk-caveira-zumbi-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-caveira.jpg",
+            "link_product": "bandana-balaclava-tubeneck-ciclismo-caveira-brk-com-fpu50"
           }
         },
         "cat_degrad": {
@@ -131,7 +141,9 @@
               "bandana-tubeneck-brk-armorx-degrade-verde-esmeralda-com-protecao-uv50",
               "bandana-tubeneck-brk-armorx-cinza-urban-com-protecao-uv50",
               "bandana-tubeneck-brk-armorx-degrade-verde-oceano-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-degrade.jpg",
+            "link_product": "bandana-tubeneck-brk-armorx-cinza-urban-com-protecao-uv50"
           }
         },
         "cat_garateia": {
@@ -150,7 +162,9 @@
               "bandana-tubeneck-brk-cinza-escamas-garateia-com-protecao-uv50",
               "bandana-tubeneck-brk-azul-garateia-bandeira-do-brasil-com-protecao-uv50",
               "bandana-tubeneck-brk-cinza-garateia-bandeira-do-brasil-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-garateia.jpg",
+            "link_product": "bandana-balaclava-tubeneck-brk-garateia-com-uv50"
           }
         },
         "cat_lisasclean": {
@@ -173,7 +187,9 @@
               "bandana-tubeneck-brk-armorx-rosa-lisa-com-protecao-uv50",
               "bandana-tubeneck-brk-armorx-preta-lisa-com-protecao-uv50",
               "bandana-tubeneck-brk-armorx-white-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-lisas-clean.jpg",
+            "link_product": "bandana-tubeneck-brk-armorx-azul-medio-lisa-com-protecao-uv50"
           }
         },
         "cat_eua": {
@@ -184,7 +200,9 @@
               "bandana-tubeneck-brk-multifuncional-bandeira-do-estados-unidos-com-protecao-uv50",
               "bandana-tubeneck-brk-route-66-com-protecao-uv50",
               "bandana-tubeneck-brk-eua-com-protecao-uv50"
-            ]
+            ],
+            "image": "shopify://shop_images/bandana-tubeneck-capa-eua.jpg",
+            "link_product": "bandana-tubeneck-brk-route-66-com-protecao-uv50"
           }
         }
       },
@@ -208,10 +226,16 @@
         "kit_text": "Monte seu kit com 3 ou mais estampas da mesma categoria",
         "kit_discount_cents": 0,
         "unit_label": "",
-        "cat_columns": 9,
+        "cat_columns": 3,
         "products_to_show": 12,
         "name_remove": "Bandana Tubeneck |Bandana Balaclava Tubeneck |Bandana Para Pescoço |Bandana para Pescoço |Bandana |Brk |BRK |Máscara Face Funny ",
-        "sort_collection": "tubenecks"
+        "sort_collection": "tubenecks",
+        "layout": "links",
+        "cover_crop": 26,
+        "card_sub": "[n] estampas",
+        "card_cta": "Montar meu kit",
+        "links_max_width": 1080,
+        "media_bg": "#f3f5f8"
       }
     },
     "intro": {

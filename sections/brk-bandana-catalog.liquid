@@ -133,6 +133,40 @@
     #brk-bc-{{ section.id }} .bc__price { font-size: 16px; }
     #brk-bc-{{ section.id }} .bc__unit { font-size: 11.5px; }
   }
+  /* formato com link: card limpo, a faixa azul da arte fica fora do quadro */
+  {%- assign keep = 100 | minus: s.cover_crop -%}
+  #brk-bc-{{ section.id }} .bc__cats--links {
+    display: grid; grid-template-columns: repeat({{ s.cat_columns }}, minmax(0, 1fr)); gap: 36px 24px;
+    max-width: {{ s.links_max_width }}px; margin: 8px auto 0; padding: 0; overflow: visible;
+  }
+  #brk-bc-{{ section.id }} .bc__cats--links > li { flex: none; min-width: 0; }
+  #brk-bc-{{ section.id }} .bc__lcard { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+  #brk-bc-{{ section.id }} .bc__lmedia {
+    position: relative; display: block; overflow: hidden; border-radius: 6px;
+    aspect-ratio: 100 / {{ keep }}; background: {{ s.media_bg }};
+  }
+  #brk-bc-{{ section.id }} .bc__lmedia img {
+    position: absolute; top: 0; left: 0; width: 100%; height: auto; aspect-ratio: 1 / 1;
+    mix-blend-mode: multiply; transform-origin: 50% 40%; transition: transform .5s ease;
+  }
+  #brk-bc-{{ section.id }} .bc__linfo { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 4px 0; text-align: center; }
+  #brk-bc-{{ section.id }} .bc__lname { font-family: var(--heading-font, inherit); font-size: 19px; line-height: 1.15; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: {{ s.text_color }}; }
+  #brk-bc-{{ section.id }} .bc__lsub { font-size: 13.5px; line-height: 1.4; opacity: .6; }
+  #brk-bc-{{ section.id }} .bc__lcta { display: inline-flex; align-items: center; gap: 6px; margin-top: 6px; font-size: 14px; font-weight: 600; color: var(--bc-accent); }
+  #brk-bc-{{ section.id }} .bc__lcta svg { transition: transform .25s ease; }
+  @media (hover: hover) {
+    #brk-bc-{{ section.id }} .bc__lcard:hover .bc__lmedia img { transform: scale(1.05); }
+    #brk-bc-{{ section.id }} .bc__lcard:hover .bc__lcta svg { transform: translateX(4px); }
+  }
+  @media (max-width: 749px) {
+    #brk-bc-{{ section.id }} .bc__cats--links { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 12px; margin: 4px 0 0; padding: 0; }
+    #brk-bc-{{ section.id }} .bc__cats--links::after { content: none; }
+    #brk-bc-{{ section.id }} .bc__cats--links > li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
+    #brk-bc-{{ section.id }} .bc__linfo { padding-top: 10px; gap: 2px; }
+    #brk-bc-{{ section.id }} .bc__lname { font-size: 15px; }
+    #brk-bc-{{ section.id }} .bc__lsub { font-size: 12px; }
+    #brk-bc-{{ section.id }} .bc__lcta { font-size: 13px; margin-top: 4px; }
+  }
 </style>
 
 <section id="brk-bc-{{ section.id }}" class="brk-bandana-catalog">
@@ -155,7 +189,7 @@
     {%- endif -%}
 
     {%- if section.blocks.size > 0 -%}
-      <ul class="bc__cats">
+      <ul class="bc__cats{% if s.layout == 'links' %} bc__cats--links{% endif %}">
         {%- for block in section.blocks -%}
           {%- liquid
             assign bs = block.settings
@@ -167,6 +201,30 @@
             endif
           -%}
           <li {{ block.shopify_attributes }}>
+            {%- if s.layout == 'links' -%}
+              {%- liquid
+                assign link_url = bs.link_product.url
+                if link_url == blank
+                  for cp in bs.products limit: 1
+                    assign link_url = cp.url
+                  endfor
+                endif
+              -%}
+              <a class="bc__lcard" href="{{ link_url | default: '#' }}">
+                <span class="bc__lmedia">
+                  {%- if cover != blank -%}
+                    {{ cover | image_url: width: 800 | image_tag: loading: 'lazy', widths: '400, 600, 800', sizes: '(min-width: 990px) 340px, 46vw', alt: bs.name }}
+                  {%- endif -%}
+                </span>
+                <span class="bc__linfo">
+                  <span class="bc__lname">{{ bs.name }}</span>
+                  {%- if s.card_sub != blank -%}<span class="bc__lsub">{{ s.card_sub | replace: '[n]', bs.products.count }}</span>{%- endif -%}
+                  {%- if s.card_cta != blank -%}
+                    <span class="bc__lcta">{{ s.card_cta }}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                  {%- endif -%}
+                </span>
+              </a>
+            {%- else -%}
             <button type="button" class="bc__cat" data-bc-cat="{{ block.id }}" aria-pressed="false">
               {%- if cover != blank -%}
                 {{ cover | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 990px) 16vw, (min-width: 750px) 24vw, 40vw', alt: bs.name }}
@@ -176,11 +234,13 @@
                 <span class="bc__cat-count">{{ bs.products.count }} estampa{% if bs.products.count != 1 %}s{% endif %}</span>
               </span>
             </button>
+            {%- endif -%}
           </li>
         {%- endfor -%}
       </ul>
     {%- endif -%}
 
+    {%- if s.layout != 'links' -%}
     <div data-bc-anchor></div>
 
     <ul class="bc__grid">
@@ -221,8 +281,10 @@
     <div class="bc__more" data-bc-more-wrap hidden>
       <button type="button" class="bc__more-btn" data-bc-more>{{ s.more_label | default: 'Ver mais' }}</button>
     </div>
+    {%- endif -%}
   </div>
 </section>
+{%- if s.layout != 'links' -%}
 <script>
   (function () {
     var root = document.getElementById('brk-bc-{{ section.id }}');
@@ -257,6 +319,7 @@
     select(first, false);
   })();
 </script>
+{%- endif -%}
 
 {% schema %}
 {
@@ -275,6 +338,11 @@
     { "type": "number", "id": "kit_discount_cents", "label": "Desconto por item no kit (centavos)", "info": "Só exibe o preço por item no card (500 = R$5,00). Tem que bater com o desconto automático da Shopify. 0 = não mostra.", "default": 0 },
     { "type": "text", "id": "unit_label", "label": "Texto do preço no kit", "info": "[preco] = preço menos o desconto.", "default": "[preco] cada no kit de 3" },
     { "type": "header", "content": "Categorias e grade" },
+    { "type": "select", "id": "layout", "label": "Formato", "default": "filter", "options": [ { "value": "filter", "label": "Cards filtram a grade de produtos" }, { "value": "links", "label": "Cards levam ao produto (sem grade)" } ] },
+    { "type": "range", "id": "cover_crop", "label": "Cortar a base da capa (formato com link)", "info": "Esconde a faixa com o nome que vem na arte (as capas da Camila: 25%).", "min": 0, "max": 40, "step": 1, "unit": "%", "default": 26 },
+    { "type": "text", "id": "card_sub", "label": "Texto abaixo do nome (formato com link)", "info": "[n] = quantidade de estampas.", "default": "[n] estampas" },
+    { "type": "text", "id": "card_cta", "label": "Chamada do card (formato com link)", "default": "Montar meu kit" },
+    { "type": "range", "id": "links_max_width", "label": "Largura máxima da grade de cards (formato com link)", "min": 600, "max": 1440, "step": 20, "unit": "px", "default": 1080 },
     { "type": "range", "id": "cat_columns", "label": "Cards de categoria por linha (desktop)", "min": 3, "max": 10, "step": 1, "default": 5 },
     { "type": "collection", "id": "sort_collection", "label": "Ordenar como a coleção", "info": "Os produtos de cada categoria seguem a ordem dessa coleção (ex.: Tubenecks, ordenada por mais vendidos). Vazio = ordem do bloco." },
     { "type": "range", "id": "products_to_show", "label": "Produtos visíveis", "info": "Quantos aparecem antes do Ver mais (e quantos ele abre).", "min": 4, "max": 60, "step": 4, "default": 12 },
@@ -305,6 +373,7 @@
       "name": "Categoria",
       "settings": [
         { "type": "text", "id": "name", "label": "Nome", "default": "Categoria" },
+        { "type": "product", "id": "link_product", "label": "Produto do card (formato com link)", "info": "Use o mais vendido da categoria. Vazio = 1º produto da lista." },
         { "type": "image_picker", "id": "image", "label": "Capa", "info": "Vazio = 1ª foto do 1º produto." },
         
         { "type": "product_list", "id": "products", "label": "Estampas", "limit": 50 }
