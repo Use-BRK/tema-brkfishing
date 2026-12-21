@@ -1,0 +1,45 @@
+{%- comment -%}Card de produto do BRK Bandanas: catálogo. Recebe: product, group (id do bloco), s (settings da seção){%- endcomment -%}
+          {%- liquid
+            assign name = product.title
+            if s.name_remove != blank
+              assign parts = s.name_remove | split: '|'
+              for part in parts
+                assign name = name | remove: part
+              endfor
+            endif
+            if s.name_cut != blank
+              assign cuts = s.name_cut | split: '|'
+              for c in cuts
+                assign name = name | split: c | first
+              endfor
+            endif
+            assign name = name | strip
+            assign unit = product.price | minus: s.kit_discount_cents | money
+          -%}
+          <li class="bc__item" data-bc-group="{{ group }}" hidden>
+            <a class="bc__card" href="{{ product.url }}">
+              <span class="bc__media">
+                {%- if product.featured_image != blank -%}
+                  {%- assign img1_class = '' -%}
+                  {%- if s.hover_image and product.images.size > 1 -%}{%- assign img1_class = 'bc__img1' -%}{%- endif -%}
+                  {{ product.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', class: img1_class, widths: '300, 450, 600', sizes: '(min-width: 990px) 18vw, (min-width: 750px) 30vw, 46vw', alt: product.title }}
+                  {%- if s.hover_image and product.images.size > 1 -%}
+                    {{ product.images[1] | image_url: width: 600 | image_tag: loading: 'lazy', class: 'bc__img2', widths: '300, 450, 600', sizes: '(min-width: 990px) 18vw, 30vw', alt: '' }}
+                  {%- endif -%}
+                {%- endif -%}
+                {%- if s.badge_tag != blank and product.tags contains s.badge_tag and product.available -%}<span class="bc__badge">{{ s.badge_label }}</span>{%- endif -%}
+              </span>
+              <span class="bc__info">
+                <span class="bc__name">{{ name }}</span>
+                <span class="bc__price">
+                  {%- if product.compare_at_price > product.price -%}<s>{{ product.compare_at_price | money }}</s>{%- endif -%}
+                  {{ product.price | money }}
+                </span>
+                {%- if product.available -%}
+                  {%- if s.unit_label != blank and s.kit_discount_cents > 0 -%}<span class="bc__unit">{{ s.unit_label | replace: '[preco]', unit }}</span>{%- endif -%}
+                {%- else -%}
+                  <span class="bc__soldout">Esgotado</span>
+                {%- endif -%}
+              </span>
+            </a>
+          </li>

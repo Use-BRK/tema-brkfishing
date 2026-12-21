@@ -2474,6 +2474,7 @@
       "settings": [
         { "type": "paragraph", "content": "Coloque logo acima do bloco Botões de compra. A aba Compre uma mostra a compra normal; Monte seu kit esconde ela e mostra os cards." },
         { "type": "collection", "id": "collection", "label": "Coleção do kit", "info": "Produtos (disponíveis) que aparecem na vitrine dos cards." },
+        { "type": "text", "id": "collection_prefix", "label": "Usar a coleção do produto que começa com", "info": "Ex.: bandanas-tubeneck- → numa Amazon, a vitrine e o kit usam a coleção bandanas-tubeneck-amazon. Vazio ou sem coleção com esse início = usa a coleção acima." },
         { "type": "select", "id": "start_tab", "label": "Aba aberta ao carregar", "default": "kit", "options": [
           { "value": "single", "label": "Compre uma" },
           { "value": "kit", "label": "Monte seu kit" }
@@ -2492,11 +2493,12 @@
         { "type": "text", "id": "change_label", "label": "Texto para trocar", "default": "Trocar" },
         { "type": "text", "id": "more_label", "label": "Botão de adicionar card", "default": "Adicionar mais uma" },
         { "type": "range", "id": "image_position", "label": "Foto usada na vitrine (posição na galeria)", "min": 1, "max": 6, "step": 1, "default": 1 },
-        { "type": "text", "id": "name_remove", "label": "Tirar do nome do produto", "default": "Máscara Face Funny ", "info": "Encurta o nome no card." },
-        { "type": "text", "id": "name_cut", "label": "Cortar o nome a partir de", "default": " Preta com" },
+        { "type": "text", "id": "name_remove", "label": "Tirar do nome do produto", "default": "Máscara Face Funny ", "info": "Encurta o nome no card. Vários: separar por |" },
+        { "type": "text", "id": "name_cut", "label": "Cortar o nome a partir de", "default": " Preta com", "info": "Vários: separar por |" },
         { "type": "header", "content": "Preço do kit" },
         { "type": "number", "id": "kit_discount", "label": "Desconto por item no kit (R$)", "default": 5, "info": "Só mostra o preço. O desconto de verdade é o automático da Shopify (KIT FACE FUNNY): os dois têm que bater." },
         { "type": "number", "id": "kit_min", "label": "Mínimo de itens para o desconto", "default": 3 },
+        { "type": "number", "id": "kit_cap", "label": "Preço do kit por item (R$)", "info": "Opcional. Preenchido: o desconto só vale para itens acima desse preço e o mínimo conta só eles (igual ao desconto da Shopify só nos produtos de preço cheio). Os que já custam isso ficam como estão." },
         { "type": "text", "id": "unit_label", "label": "Texto do preço por item", "default": "[preco] cada" },
         { "type": "text", "id": "save_label", "label": "Texto da economia", "default": "Você economiza [valor] no kit" },
         { "type": "header", "content": "Botão e carrinho" },

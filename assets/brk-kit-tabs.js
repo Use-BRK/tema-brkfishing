@@ -223,10 +223,18 @@
       const filled = this.slots.filter((s) => s.productId);
       const full = filled.reduce((sum, s) => sum + this.byId.get(s.productId).price, 0);
       const off = Number(d.kitDiscount) || 0;
-      const hasDiscount = off > 0 && this.slots.length >= (Number(d.kitMin) || 1);
+      const cap = Number(d.kitCap) || 0;
+      const kitMin = Number(d.kitMin) || 1;
+      // com preço do kit (cap): só os itens acima dele têm desconto e só eles contam para o mínimo
+      const eligible = (p) => !cap || p.price > cap;
+      const eligibleCount = cap ? filled.filter((s) => eligible(this.byId.get(s.productId))).length : this.slots.length;
+      const hasDiscount = off > 0 && eligibleCount >= kitMin;
       const unitOff = hasDiscount ? off : 0;
-      const total = filled.reduce((sum, s) => sum + Math.max(0, this.byId.get(s.productId).price - unitOff), 0);
-      const basePrice = this.products[0].price;
+      const total = filled.reduce((sum, s) => {
+        const p = this.byId.get(s.productId);
+        return sum + Math.max(0, p.price - (eligible(p) ? unitOff : 0));
+      }, 0);
+      const basePrice = cap ? cap + unitOff : this.products[0].price;
       this.querySelector("[data-count]").textContent = `${filled.length} de ${this.slots.length} escolhidas`;
       this.querySelector("[data-unit]").textContent = (d.unitLabel || "[preco] cada").replace(
         "[preco]",

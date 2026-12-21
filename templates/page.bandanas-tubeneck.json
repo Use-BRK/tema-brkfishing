@@ -1,0 +1,276 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "catalog": {
+      "type": "brk-bandana-catalog",
+      "blocks": {
+        "cat_facefunny": {
+          "type": "category",
+          "settings": {
+            "name": "Face Funny",
+            "products": [
+              "bandana-tubeneck-brk-smoking-monkey-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-diamond-smile-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-crazy-smile-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-cools-dude-tongue-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-smoking-old-man-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-smoking-grandpa-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-no-dentist-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-big-nose-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-old-man-preta-com-protecao-uv50",
+              "bandana-tubeneck-brk-grandpa-preta-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_amazon": {
+          "type": "category",
+          "settings": {
+            "name": "Amazon",
+            "products": [
+              "bandana-tubeneck-brk-araras-amazon-com-protecao-uv50",
+              "bandana-tubeneck-brk-amazon-rio-solimoes-cobre-com-uv50",
+              "bandana-tubeneck-brk-amazon-jacare-acu-verde-militar-com-uv50",
+              "bandana-tubeneck-brk-amazon-onca-pintada-azul-com-uv50",
+              "bandana-tubeneck-brk-amazon-tucunare-acu-degrade-dourado-com-uv50",
+              "bandana-tubeneck-brk-amazon-pirarucu-escamas-vermelhas-com-uv50",
+              "bandana-tubeneck-brk-amazon-tucano-tribal-laranja-e-preto-com-uv50",
+              "bandana-tubeneck-brk-amazon-rio-amazonas-azul-com-uv50",
+              "bandana-tubeneck-brk-amazon-encontro-das-aguas-preto-e-dourado-com-uv50",
+              "bandana-tubeneck-brk-amazon-arara-azul-tribal-com-uv50",
+              "bandana-tubeneck-brk-amazon-tucunare-acu-tribal-verde-militar-com-uv50",
+              "bandana-tubeneck-brk-amazon-rio-xingu-azul-com-uv50",
+              "bandana-tubeneck-brk-amazon-rio-negro-preto-ocre-com-uv50",
+              "bandana-tubeneck-brk-amazon-jiboia-tribal-verde-militar-com-uv50"
+            ]
+          }
+        },
+        "cat_brasil": {
+          "type": "category",
+          "settings": {
+            "name": "Brasil",
+            "products": [
+              "bandana-tubeneck-brk-multifuncional-bandeira-do-brasil-com-protecao-uv50",
+              "bandana-tubeneck-brk-multifuncional-bandeira-do-brasil-2-com-protecao-uv50",
+              "bandana-tubeneck-brk-multifuncional-branca-brasil-com-protecao-uv50",
+              "bandana-tubeneck-brk-multifuncional-bandeira-do-brasil-3-com-protecao-uv50",
+              "bandana-balaclava-tubeneck-brk-brasil-verde-com-uv50",
+              "bandana-tubeneck-brk-brasil-caveira-com-protecao-uv50",
+              "bandana-tubeneck-brk-verde-com-bandeira-do-brasil-com-uv50",
+              "bandana-tubeneck-brk-aqui-e-o-brasil-classica-10-amarela-com-protecao-uv50",
+              "bandana-tubeneck-brk-aqui-e-o-brasil-folhagem-preta-com-protecao-uv50-1",
+              "bandana-tubeneck-brk-aqui-e-o-brasil-caramelo-de-oculos-amarelo-com-protecao-uv50",
+              "bandana-tubeneck-brk-aqui-e-o-brasil-onca-sombreada-azul-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_camuflado": {
+          "type": "category",
+          "settings": {
+            "name": "Camuflado",
+            "products": [
+              "bandana-tubeneck-brk-fishing-com-protecao-uv-50-t089",
+              "bandana-para-pescoco-brk-real-tree-camu-com-protecao-uv50-envio-imediato",
+              "bandana-balaclava-tubeneck-brk-real-tree-orange-t210",
+              "bandana-balaclava-tubeneck-brk-camuflado",
+              "bandana-tubeneck-brk-multifuncional-camuflado-com-protecao-uv50",
+              "bandana-para-pescoco-brk-real-tree-com-protecao-uv50-envio-imediato",
+              "bandana-balaclava-tubeneck-brk-camuflada-new-generation-com-protecao-uv50",
+              "bandana-balaclava-tubeneck-brk-camuflada-verde-oliva-com-protecao-solar-uv50",
+              "bandana-tubeneck-brk-laranja-camuflado-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflado-urbano-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflada-folhas-e-galhos-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflada-textura-tronco-arvore-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflada-floresta-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflada-folhas-e-galhos-tipo-2-com-protecao-uv50",
+              "bandana-tubeneck-brk-camuflada-floresta-tipo-2-com-protecao-uv50",
+              "bandana-tubeneck-brk-strong-fishing-preta-com-uv50",
+              "bandana-tubeneck-brk-armorx-preta-estampa-camuflado-abstrato-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_caveira": {
+          "type": "category",
+          "settings": {
+            "name": "Caveira",
+            "products": [
+              "bandana-balaclava-tubeneck-ciclismo-caveira-brk-com-fpu50",
+              "bandana-tubeneck-brk-caveira-brasil-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-mecanica-detalhes-dourados-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-fogo-e-dragao-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-realista-com-protecao-uv50-1",
+              "bandana-tubeneck-brk-caveira-com-protecao-uv50-1",
+              "bandana-tubeneck-brk-caveira-metal-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-palhaco-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-rabiscos-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-realista-com-protecao-uv50",
+              "bandana-tubeneck-brk-caveira-zumbi-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_degrad": {
+          "type": "category",
+          "settings": {
+            "name": "Degradê",
+            "products": [
+              "bandana-balaclava-tubeneck-brk-brasil-02-com-protecao-uv50",
+              "bandana-tubeneck-brk-rosa-e-roxo-degrade-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-degrade-azul-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-branco-escamas-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-verde-escamas-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-verde-militar-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-degrade-sunset-amarelo-e-laranja-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-degrade-verde-lima-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-degrade-verde-esmeralda-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-cinza-urban-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-degrade-verde-oceano-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_garateia": {
+          "type": "category",
+          "settings": {
+            "name": "Garateia",
+            "products": [
+              "bandana-balaclava-tubeneck-brk-garateia-com-uv50",
+              "bandana-tubeneck-brk-azul-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-branco-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-cinza-liso-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-cinza-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-verde-musgo-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-azul-escamas-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-gradiente-escamas-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-cinza-escamas-garateia-com-protecao-uv50",
+              "bandana-tubeneck-brk-azul-garateia-bandeira-do-brasil-com-protecao-uv50",
+              "bandana-tubeneck-brk-cinza-garateia-bandeira-do-brasil-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_lisasclean": {
+          "type": "category",
+          "settings": {
+            "name": "Lisas Clean",
+            "products": [
+              "bandana-tubeneck-yellow-brk-com-protecao-uv50",
+              "bandana-tubeneck-brk-verde-oliva",
+              "bandana-tubeneck-brk-preto-liso-com-protecao-uv50",
+              "bandana-tubeneck-brk-rosa-liso-com-protecao-uv50",
+              "bandana-tubeneck-brk-branco-liso-com-protecao-uv50",
+              "bandana-tubeneck-brk-laranja-liso-com-protecao-uv50",
+              "bandana-tubeneck-brk-roxo-mosaico-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-coral-com-protecao-uv50-1",
+              "bandana-tubeneck-brk-armorx-azul-medio-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-azul-claro-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-azul-royal-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-lilas-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-rosa-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-preta-lisa-com-protecao-uv50",
+              "bandana-tubeneck-brk-armorx-white-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_eua": {
+          "type": "category",
+          "settings": {
+            "name": "EUA",
+            "products": [
+              "bandana-tubeneck-brk-multifuncional-bandeira-do-estados-unidos-com-protecao-uv50",
+              "bandana-tubeneck-brk-route-66-com-protecao-uv50",
+              "bandana-tubeneck-brk-eua-com-protecao-uv50"
+            ]
+          }
+        }
+      },
+      "block_order": [
+        "cat_facefunny",
+        "cat_amazon",
+        "cat_brasil",
+        "cat_camuflado",
+        "cat_caveira",
+        "cat_degrad",
+        "cat_garateia",
+        "cat_lisasclean",
+        "cat_eua"
+      ],
+      "settings": {
+        "eyebrow": "Proteção UV50+",
+        "title": "Bandanas Tubeneck",
+        "subtitle": "",
+        "kit_tag": "Kit",
+        "kit_title": "Leve 3 e pague R$29,90 cada",
+        "kit_text": "Monte seu kit com 3 ou mais estampas da mesma categoria",
+        "kit_discount_cents": 0,
+        "unit_label": "",
+        "cat_columns": 9,
+        "products_to_show": 12,
+        "name_remove": "Bandana Tubeneck |Bandana Balaclava Tubeneck |Bandana Para Pescoço |Bandana para Pescoço |Bandana |Brk |BRK |Máscara Face Funny ",
+        "sort_collection": "tubenecks"
+      }
+    },
+    "intro": {
+      "type": "brk-summer-intro",
+      "settings": {
+        "image": "shopify://shop_images/bandana-tubeneck-diferenciais.jpg",
+        "image_side": "left",
+        "label": "",
+        "eyebrow": "Por que tubeneck BRK",
+        "title": "Feita pra longas jornadas no sol",
+        "text": "<p>Tecido liga light leve, frio e respirável, que não incomoda mesmo depois de horas de exposição.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "image_full": true
+      },
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sun",
+            "title": "Proteção solar UV50+",
+            "text": "<p>Protege rosto, cabeça e pescoço dos raios UV.</p>"
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "wind",
+            "title": "Proteção contra vento e poeira",
+            "text": "<p>Ideal pra pesca, trilha, moto e esportes ao ar livre.</p>"
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "feather",
+            "title": "Elastano ajustável",
+            "text": "<p>92% poliéster e 8% elastano: veste bem e se ajusta ao rosto.</p>"
+          }
+        },
+        "b4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shield",
+            "title": "Conforto térmico",
+            "text": "<p>Leve, fria e respirável pra usar o dia inteiro.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    }
+  },
+  "order": [
+    "catalog",
+    "intro"
+  ]
+}

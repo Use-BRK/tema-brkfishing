@@ -80,6 +80,11 @@
     #brk-si-{{ section.id }} .si__list { margin-top: 28px; }
     #brk-si-{{ section.id }} .si__btn { margin-top: 28px; }
   }
+  {%- if s.image_full -%}
+  /* foto inteira: sem corte, no formato original da imagem */
+  #brk-si-{{ section.id }} .si__media { aspect-ratio: auto !important; background: transparent; }
+  #brk-si-{{ section.id }} .si__media img { position: static; display: block; height: auto; object-fit: contain; }
+  {%- endif -%}
 </style>
 
 <section id="brk-si-{{ section.id }}" class="brk-summer-intro">
@@ -121,6 +126,7 @@
   "class": "section-brk-summer-intro",
   "settings": [
     { "type": "image_picker", "id": "image", "label": "Foto", "info": "Ideal: retrato 1200x1500." },
+    { "type": "checkbox", "id": "image_full", "label": "Mostrar a foto inteira (sem cortar)", "info": "Para artes com texto, como grade de diferenciais.", "default": false },
     { "type": "select", "id": "image_side", "label": "Foto do lado", "default": "left", "options": [ { "value": "left", "label": "Esquerdo" }, { "value": "right", "label": "Direito" } ] },
     { "type": "text", "id": "label", "label": "Selo sobre a foto", "default": "Proteção UV50+" },
     { "type": "text", "id": "eyebrow", "label": "Chamada", "default": "Feito para o sol" },

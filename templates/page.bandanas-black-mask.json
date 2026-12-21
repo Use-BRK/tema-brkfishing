@@ -1,0 +1,186 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "catalog": {
+      "type": "brk-bandana-catalog",
+      "blocks": {
+        "cat_premium": {
+          "type": "category",
+          "settings": {
+            "name": "Premium",
+            "products": [
+              "bandana-black-mask-brk-onix-black-com-protecao-uv50",
+              "bandana-black-mask-brk-hook-blue-com-protecao-uv50",
+              "bandana-black-mask-brk-black-hunter-uv50",
+              "bandana-black-mask-brk-shadow-camo-com-protecao-uv50",
+              "bandana-black-mask-brk-premium-diversos-modelos",
+              "bandana-black-mask-brk-topo-gray-com-protecao-uv50",
+              "bandana-black-mask-brk-adventure-green-com-protecao-uv50",
+              "bandana-black-mask-brk-verde-strike-uv50",
+              "bandana-black-mask-brk-rosa-neon-uv50",
+              "bandana-black-mask-brk-off-white-com-protecao-uv50",
+              "bandana-black-mask-brk-azul-gradient-com-protecao-uv50",
+              "bandana-black-mask-brk-desert-com-protecao-uv50",
+              "bandana-black-mask-brk-reel-azul-marinho-com-protecao-uv50",
+              "bandana-black-mask-brk-grafite-com-protecao-uv50",
+              "bandana-black-mask-brk-desert-stone-com-protecao-uv50",
+              "bandana-black-mask-brk-golden-sunset-uv50",
+              "bandana-black-mask-brk-orquidea-uv50",
+              "bandana-black-mask-brk-hexa-blue-com-protecao-uv50",
+              "bandana-black-mask-brk-topo-forest-com-protecao-uv50",
+              "bandana-black-mask-brk-verde-esmeralda-com-protecao-uv50",
+              "bandana-black-mask-brk-silver-gray-com-protecao-uv50",
+              "bandana-black-mask-brk-ocean-blue-com-protecao-uv50",
+              "bandana-black-mask-brk-aqua-deep-com-protecao-uv50",
+              "bandana-black-mask-brk-peacock-bass-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_camuflada": {
+          "type": "category",
+          "settings": {
+            "name": "Camufladas",
+            "products": [
+              "bandana-black-mask-brk-bark-uv50",
+              "bandana-black-mask-brk-camuflado-real-tree-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflada-floresta-com-protecao-uv50",
+              "bandana-black-mask-brk-laranja-camuflado-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflada-verde-com-protecao-uv50",
+              "bandana-black-mask-brk-hunter-uv50",
+              "bandana-black-mask-brk-camuflada-floresta-tipo-2-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflada-folhas-e-galhos-com-protecao-uv50",
+              "bandana-black-mask-brk-branco-e-cinza-camuflado-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflada-digital-florestal-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflado-real-tree-laranja-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflado-militar-com-protecao-uv50",
+              "bandana-black-mask-brk-midnight-timber-uv50",
+              "bandana-black-mask-brk-autumn-timber-uv50",
+              "bandana-black-mask-brk-forest-uv50",
+              "bandana-black-mask-brk-birch-woodland-uv50",
+              "bandana-black-mask-brk-camuflado-com-protecao-uv50",
+              "bandana-black-mask-brk-camuflado-robalo-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_peixe": {
+          "type": "category",
+          "settings": {
+            "name": "Peixes",
+            "products": [
+              "bandana-black-mask-brk-preto-com-protecao-uv50-1",
+              "bandana-black-mask-brk-azul-claro-com-protecao-uv50",
+              "bandana-black-mask-brk-amarela-e-verde-com-protecao-uv50",
+              "bandana-black-mask-brk-kayak-fishing-com-protecao-uv50",
+              "bandana-black-mask-brk-roxo-com-peixes-com-protecao-uv50",
+              "bandana-black-mask-brk-robalo-cinza-e-dourado-com-protecao-uv50",
+              "bandana-black-mask-brk-tucunare-com-protecao-uv50",
+              "bandana-black-mask-brk-cinza-tucunare-com-protecao-uv50",
+              "bandana-black-mask-brk-amarelo-tucunare-com-protecao-uv50",
+              "bandana-black-mask-brk-branco-e-azul-tucunare-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_degrade": {
+          "type": "category",
+          "settings": {
+            "name": "Degradê",
+            "products": [
+              "bandana-black-mask-brk-azul-escuro-rajado-com-protecao-uv50",
+              "bandana-black-mask-brk-rosa-degrade-roxo-protecao-uv50",
+              "bandana-black-mask-brk-degrade-roxo-e-vermelho-com-protecao-uv50",
+              "bandana-black-mask-brk-degrade-rosa-vermelho-e-roxo-com-protecao-uv50",
+              "bandana-black-mask-brk-degrade-rosa-com-protecao-uv50",
+              "bandana-black-mask-brk-laranja-e-cinza-degrade-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_lisa": {
+          "type": "category",
+          "settings": {
+            "name": "Lisas",
+            "products": [
+              "bandana-black-mask-brk-preto-liso-com-protecao-uv50",
+              "bandana-black-mask-brk-azul-naval-com-protecao-uv50",
+              "bandana-black-mask-brk-verde-musgo-liso-protecao-uv50",
+              "bandana-black-mask-brk-branco-liso-com-protecao-uv50",
+              "bandana-black-mask-brk-vermelho-liso-protecao-uv50",
+              "bandana-black-mask-brk-roxo-liso-protecao-uv50"
+            ]
+          }
+        },
+        "cat_estampada": {
+          "type": "category",
+          "settings": {
+            "name": "Coloridas",
+            "products": [
+              "bandana-black-mask-brk-cinza-com-protecao-uv50-1",
+              "bandana-black-mask-brk-cinza-escuro-com-protecao-uv50",
+              "bandana-black-mask-brk-marrom-rajado-com-protecao-uv50",
+              "bandana-black-mask-brk-azul-e-preto-com-protecao-uv50",
+              "bandana-black-mask-brk-roxo-e-branco-com-protecao-uv50",
+              "bandana-black-mask-brk-branco-e-preto-com-protecao-uv50",
+              "bandana-black-mask-brk-roxo-mosaico-protecao-uv50",
+              "bandana-black-mask-brk-roxa-e-branca-com-protecao-uv50",
+              "bandana-black-mask-brk-cinza-com-protecao-uv50",
+              "bandana-black-mask-brk-vermelho-com-protecao-uv50",
+              "bandana-black-mask-brk-isca-artificial-com-protecao-uv50",
+              "bandana-black-mask-brk-preto-e-laranja-com-protecao-uv50-1",
+              "bandana-black-mask-brk-verde-escuro-protecao-uv50",
+              "bandana-black-mask-brk-laranja-e-preto-com-protecao-uv50",
+              "bandana-black-mask-brk-preto-e-laranja-com-protecao-uv50",
+              "bandana-black-mask-brk-laranja-preto-com-protecao-uv50",
+              "bandana-black-mask-brk-preto-e-branco-com-protecao-uv50",
+              "bandana-black-mask-brk-preto-com-protecao-uv50",
+              "bandana-black-mask-brk-amarelo-com-protecao-uv50",
+              "bandana-black-mask-brk-laranja-com-protecao-uv50",
+              "bandana-black-mask-brk-hq-2-com-protecao-uv50"
+            ]
+          }
+        },
+        "cat_caveira": {
+          "type": "category",
+          "settings": {
+            "name": "Caveiras",
+            "products": [
+              "bandana-black-mask-brk-caveira-mecanica-detalhes-dourados-com-protecao-uv50",
+              "bandana-black-mask-brk-caveira-fogo-e-dragao-com-protecao-uv50",
+              "bandana-black-mask-brk-caveira-realista-com-protecao-uv50"
+            ]
+          }
+        }
+      },
+      "block_order": [
+        "cat_premium",
+        "cat_camuflada",
+        "cat_peixe",
+        "cat_degrade",
+        "cat_lisa",
+        "cat_estampada",
+        "cat_caveira"
+      ],
+      "settings": {
+        "eyebrow": "Linha Black Mask",
+        "title": "Bandanas Black Mask",
+        "subtitle": "",
+        "kit_title": "",
+        "kit_discount_cents": 0,
+        "cat_columns": 7,
+        "products_to_show": 12,
+        "name_remove": "Bandana BlackMask |Bandana Black Mask |Bandana Camuflada Black Mask |Bandana Balaclava Tubeneck |Brk |BRK ",
+        "name_cut": " com Proteção| Com Proteção| Proteção| UV50",
+        "sort_collection": "blackmasks"
+      }
+    }
+  },
+  "order": [
+    "catalog"
+  ]
+}

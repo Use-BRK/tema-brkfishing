@@ -1,0 +1,316 @@
+{%- comment -%}
+  BRK Bandanas — catálogo por categoria de estampa.
+  Cada bloco = uma categoria (nome, capa, lista de produtos). Cards de categoria no topo + abas que filtram a grade.
+  Sem capa no bloco = usa a foto do 1º produto da categoria.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign total = 0
+  for block in section.blocks
+    assign total = total | plus: block.settings.products.count
+  endfor
+-%}
+<style>
+  #brk-bc-{{ section.id }} {
+    --bc-accent: {{ s.accent_color }}; --bc-dark: {{ s.dark_color }}; --bc-cols: {{ s.columns_desktop }};
+    background: {{ s.bg_color }}; color: {{ s.text_color }};
+    padding: {{ s.padding_top }}px 0 {{ s.padding_bottom }}px;
+  }
+  #brk-bc-{{ section.id }} .bc__wrap { max-width: 1440px; margin: 0 auto; padding: 0 24px; }
+  #brk-bc-{{ section.id }} .bc__head { text-align: center; max-width: 760px; margin: 0 auto 24px; }
+  #brk-bc-{{ section.id }} .bc__eyebrow { margin: 0 0 14px; font-size: 12px; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--bc-accent); }
+  #brk-bc-{{ section.id }} .bc__title {
+    margin: 0; color: {{ s.text_color }}; font-family: var(--heading-font, inherit);
+    font-size: clamp(34px, 3.4vw, 50px); line-height: 1.05; font-weight: 700; letter-spacing: 0; text-transform: uppercase; text-wrap: balance;
+  }
+  #brk-bc-{{ section.id }} .bc__sub { margin: 16px auto 0; font-size: 16px; line-height: 1.55; opacity: .72; text-wrap: balance; }
+  #brk-bc-{{ section.id }} .bc__kit {
+    display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap;
+    margin: 0 auto 24px; padding: 14px 20px; border-radius: 4px; text-align: center;
+    background: linear-gradient(135deg, var(--bc-dark) 0%, #05080d 100%); color: #fff;
+  }
+  #brk-bc-{{ section.id }} .bc__kit strong { color: #fff; font-size: 17px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+  #brk-bc-{{ section.id }} .bc__kit span { color: #fff; font-size: 14px; opacity: .8; }
+  #brk-bc-{{ section.id }} .bc__kit em { font-style: normal; padding: 5px 10px; border-radius: 999px; background: var(--bc-accent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+
+  /* cards de categoria */
+  #brk-bc-{{ section.id }} .bc__cats {
+    display: grid; grid-template-columns: repeat({{ s.cat_columns }}, minmax(0, 1fr)); gap: 14px;
+    margin: 0 0 36px; padding: 0; list-style: none;
+  }
+  #brk-bc-{{ section.id }} .bc__cat {
+    position: relative; display: block; width: 100%; padding: 0; border: 0; cursor: pointer; overflow: hidden;
+    aspect-ratio: 1 / 1; border-radius: 4px; background: {{ s.media_bg }}; color: #fff; font: inherit; text-align: left;
+  }
+  #brk-bc-{{ section.id }} .bc__cat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+  #brk-bc-{{ section.id }} .bc__cat::after {
+    content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(5,8,13,.85) 0%, rgba(5,8,13,.2) 45%, rgba(5,8,13,0) 70%);
+  }
+  #brk-bc-{{ section.id }} .bc__cat-txt { position: absolute; left: 14px; right: 14px; bottom: 12px; z-index: 1; display: flex; flex-direction: column; gap: 3px; }
+  #brk-bc-{{ section.id }} .bc__cat-name { font-size: 16px; line-height: 1.1; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+  #brk-bc-{{ section.id }} .bc__cat-count { font-size: 12px; opacity: .8; }
+  #brk-bc-{{ section.id }} .bc__cat { transition: opacity .2s ease; }
+  #brk-bc-{{ section.id }} .bc__cats:has(.bc__cat[aria-pressed="true"]) .bc__cat[aria-pressed="false"] { opacity: .55; }
+  #brk-bc-{{ section.id }} .bc__cat[aria-pressed="false"]:hover { opacity: 1; }
+  #brk-bc-{{ section.id }} .bc__cat[aria-pressed="true"] { outline: 3px solid var(--bc-accent); outline-offset: -3px; }
+  @media (hover: hover) { #brk-bc-{{ section.id }} .bc__cat:hover img { transform: scale(1.05); } }
+
+  /* abas */
+  #brk-bc-{{ section.id }} .bc__tabs-bar { position: sticky; top: var(--header-height, 0px); z-index: 3; background: {{ s.bg_color }}; padding: 12px 0; margin: 0 0 28px; }
+  #brk-bc-{{ section.id }} .bc__tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  #brk-bc-{{ section.id }} .bc__tab {
+    min-height: 40px; padding: 0 18px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+    border: 1px solid #e3e3e3; background: #fff; color: {{ s.text_color }};
+    font: inherit; font-size: 14px; font-weight: 500; line-height: 1; transition: background .2s, color .2s, border-color .2s;
+  }
+  #brk-bc-{{ section.id }} .bc__tab:hover { border-color: var(--bc-accent); }
+  #brk-bc-{{ section.id }} .bc__tab[aria-pressed="true"] { background: var(--bc-accent); border-color: var(--bc-accent); color: #fff; }
+  #brk-bc-{{ section.id }} .bc__tab small { margin-left: 6px; font-size: 12px; opacity: .6; }
+  #brk-bc-{{ section.id }} .bc__cat-desc { text-align: center; max-width: 680px; margin: -8px auto 28px; font-size: 15px; line-height: 1.55; opacity: .72; }
+  #brk-bc-{{ section.id }} .bc__cat-desc:empty { display: none; }
+
+  /* grade */
+  #brk-bc-{{ section.id }} .bc__grid { display: grid; grid-template-columns: repeat(var(--bc-cols), minmax(0, 1fr)); gap: 36px 18px; margin: 0; padding: 0; list-style: none; }
+  #brk-bc-{{ section.id }} .bc__item[hidden] { display: none; }
+  #brk-bc-{{ section.id }} .bc__card { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+  #brk-bc-{{ section.id }} .bc__media { position: relative; overflow: hidden; aspect-ratio: {{ s.media_ratio }}; border-radius: 4px; background: {{ s.media_bg }}; }
+  #brk-bc-{{ section.id }} .bc__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: {{ s.media_fit }}; mix-blend-mode: darken; transition: opacity .4s ease, transform .5s ease; }
+  #brk-bc-{{ section.id }} .bc__media .bc__img2 { opacity: 0; }
+  @media (hover: hover) {
+    #brk-bc-{{ section.id }} .bc__card:hover .bc__media img { transform: scale(1.03); }
+    #brk-bc-{{ section.id }} .bc__card:hover .bc__img2 { opacity: 1; }
+    #brk-bc-{{ section.id }} .bc__card:hover .bc__img1 { opacity: 0; }
+  }
+  #brk-bc-{{ section.id }} .bc__badge {
+    position: absolute; top: 10px; left: 10px; z-index: 1; padding: 4px 7px; border-radius: 2px;
+    background: var(--bc-dark); color: #fff; font-size: 9.5px; font-weight: 600; line-height: 1; letter-spacing: .1em; text-transform: uppercase;
+  }
+  #brk-bc-{{ section.id }} .bc__info { flex: 1; display: flex; flex-direction: column; gap: 6px; padding: 12px 2px 0; text-align: center; }
+  #brk-bc-{{ section.id }} .bc__name { margin: 0; font-size: 14.5px; line-height: 1.35; font-weight: 500; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; }
+  #brk-bc-{{ section.id }} .bc__price { margin-top: auto; padding-top: 4px; font-size: 18px; line-height: 1.2; font-weight: 700; color: var(--bc-accent); }
+  #brk-bc-{{ section.id }} .bc__price s { margin-right: 6px; font-size: 13px; font-weight: 400; color: #8a8a8a; }
+  #brk-bc-{{ section.id }} .bc__unit { font-size: 12.5px; line-height: 1.4; font-weight: 600; color: var(--bc-dark); }
+  #brk-bc-{{ section.id }} .bc__soldout { font-size: 12.5px; font-weight: 600; opacity: .6; }
+  #brk-bc-{{ section.id }} .bc__more { display: flex; justify-content: center; margin-top: 44px; }
+  #brk-bc-{{ section.id }} .bc__more[hidden] { display: none; }
+  #brk-bc-{{ section.id }} .bc__more-btn {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 40px; border-radius: 999px; cursor: pointer;
+    border: 0; background: var(--bc-accent); color: #fff; font: inherit; font-size: 15px; font-weight: 600; line-height: 1; transition: filter .2s ease;
+  }
+  #brk-bc-{{ section.id }} .bc__more-btn:hover { filter: brightness(.88); }
+
+  @media (max-width: 989px) {
+    #brk-bc-{{ section.id }} .bc__cats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    #brk-bc-{{ section.id }} .bc__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 749px) {
+    #brk-bc-{{ section.id }} { padding-top: {{ s.padding_top_mobile }}px; padding-bottom: {{ s.padding_bottom_mobile }}px; }
+    #brk-bc-{{ section.id }} .bc__wrap { padding: 0 16px; }
+    #brk-bc-{{ section.id }} .bc__head { margin-bottom: 16px; }
+    #brk-bc-{{ section.id }} .bc__eyebrow { margin-bottom: 10px; font-size: 11px; }
+    #brk-bc-{{ section.id }} .bc__title { font-size: clamp(20px, calc(140vw / {{ s.title.size | at_least: 17 }}), 32px); white-space: nowrap; }
+    #brk-bc-{{ section.id }} .bc__sub { font-size: 14.5px; margin-top: 12px; }
+    #brk-bc-{{ section.id }} .bc__kit { display: flex; width: fit-content; max-width: 100%; margin: 0 auto 16px; padding: 7px 14px 7px 8px; gap: 8px; border-radius: 999px; }
+    #brk-bc-{{ section.id }} .bc__kit strong { font-size: 12px; letter-spacing: .04em; }
+    #brk-bc-{{ section.id }} .bc__kit em { padding: 3px 7px; font-size: 10px; }
+    #brk-bc-{{ section.id }} .bc__kit span { display: none; }
+    /* categorias em carrossel */
+    #brk-bc-{{ section.id }} .bc__cats {
+      display: flex; gap: 12px; margin: 0 -16px 28px; padding: 0 16px; scroll-padding-left: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    }
+    #brk-bc-{{ section.id }} .bc__cats::-webkit-scrollbar { display: none; }
+    #brk-bc-{{ section.id }} .bc__cats > li { flex: 0 0 calc((100vw - 44px) / 2.35); scroll-snap-align: start; }
+    #brk-bc-{{ section.id }} .bc__cats::after { content: ''; flex: 0 0 4px; }
+    #brk-bc-{{ section.id }} .bc__cat-name { font-size: 14px; }
+    #brk-bc-{{ section.id }} .bc__cat-txt { left: 10px; right: 10px; bottom: 10px; }
+    /* abas roláveis */
+    #brk-bc-{{ section.id }} .bc__tabs-bar { margin: 0 -16px 20px; padding: 10px 0; }
+    #brk-bc-{{ section.id }} .bc__tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 0 16px; scrollbar-width: none; }
+    #brk-bc-{{ section.id }} .bc__tabs::-webkit-scrollbar { display: none; }
+    #brk-bc-{{ section.id }} .bc__tab { min-height: 36px; padding: 0 14px; font-size: 13px; }
+    #brk-bc-{{ section.id }} .bc__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 12px; }
+    #brk-bc-{{ section.id }} .bc__name { font-size: 13px; }
+    #brk-bc-{{ section.id }} .bc__price { font-size: 16px; }
+    #brk-bc-{{ section.id }} .bc__unit { font-size: 11.5px; }
+  }
+</style>
+
+<section id="brk-bc-{{ section.id }}" class="brk-bandana-catalog">
+  <div class="bc__wrap">
+    {%- if s.eyebrow != blank or s.title != blank or s.subtitle != blank -%}
+      <div class="bc__head">
+        {%- if s.eyebrow != blank -%}<p class="bc__eyebrow">{{ s.eyebrow }}</p>{%- endif -%}
+        {%- if s.title != blank -%}<h1 class="bc__title">{{ s.title }}</h1>{%- endif -%}
+        {%- if s.subtitle != blank -%}<p class="bc__sub">{{ s.subtitle }}</p>{%- endif -%}
+      </div>
+    {%- endif -%}
+
+
+    {%- if s.kit_title != blank -%}
+      <div class="bc__kit">
+        {%- if s.kit_tag != blank -%}<em>{{ s.kit_tag }}</em>{%- endif -%}
+        <strong>{{ s.kit_title }}</strong>
+        {%- if s.kit_text != blank -%}<span>{{ s.kit_text }}</span>{%- endif -%}
+      </div>
+    {%- endif -%}
+
+    {%- if section.blocks.size > 0 -%}
+      <ul class="bc__cats">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign bs = block.settings
+            assign cover = bs.image
+            if cover == blank
+              for cp in bs.products limit: 1
+                assign cover = cp.featured_image
+              endfor
+            endif
+          -%}
+          <li {{ block.shopify_attributes }}>
+            <button type="button" class="bc__cat" data-bc-cat="{{ block.id }}" aria-pressed="false">
+              {%- if cover != blank -%}
+                {{ cover | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 990px) 16vw, (min-width: 750px) 24vw, 40vw', alt: bs.name }}
+              {%- endif -%}
+              <span class="bc__cat-txt">
+                <span class="bc__cat-name">{{ bs.name }}</span>
+                <span class="bc__cat-count">{{ bs.products.count }} estampa{% if bs.products.count != 1 %}s{% endif %}</span>
+              </span>
+            </button>
+          </li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+
+    <div data-bc-anchor></div>
+
+    <ul class="bc__grid">
+      {%- liquid
+        assign sort_col = collections[s.sort_collection]
+        assign seen = '|'
+        assign pairs = '|'
+        for block in section.blocks
+          for bp in block.settings.products
+            assign pairs = pairs | append: block.id | append: '~' | append: bp.handle | append: '|'
+          endfor
+        endfor
+      -%}
+      {%- if sort_col != blank and sort_col.products_count > 0 -%}
+        {%- comment -%} ordem da coleção de referência (ex.: mais vendidos) {%- endcomment -%}
+        {%- paginate sort_col.products by 250 -%}
+          {%- for product in sort_col.products -%}
+            {%- for block in section.blocks -%}
+              {%- assign needle = '|' | append: block.id | append: '~' | append: product.handle | append: '|' -%}
+              {%- if pairs contains needle -%}
+                {%- render 'brk-bandana-card', product: product, group: block.id, s: s -%}
+                {%- assign seen = seen | append: block.id | append: product.handle | append: '|' -%}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endfor -%}
+        {%- endpaginate -%}
+      {%- endif -%}
+      {%- comment -%} produtos que não estão na coleção de referência vão no fim, na ordem do bloco {%- endcomment -%}
+      {%- for block in section.blocks -%}
+        {%- for product in block.settings.products -%}
+          {%- assign key = '|' | append: block.id | append: product.handle | append: '|' -%}
+          {%- unless seen contains key -%}
+            {%- render 'brk-bandana-card', product: product, group: block.id, s: s -%}
+          {%- endunless -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    </ul>
+    <div class="bc__more" data-bc-more-wrap hidden>
+      <button type="button" class="bc__more-btn" data-bc-more>{{ s.more_label | default: 'Ver mais' }}</button>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    var root = document.getElementById('brk-bc-{{ section.id }}');
+    if (!root) return;
+    var STEP = {{ s.products_to_show }};
+    var items = Array.prototype.slice.call(root.querySelectorAll('[data-bc-group]'));
+    var cats = root.querySelectorAll('[data-bc-cat]');
+    var more = root.querySelector('[data-bc-more]');
+    var wrap = root.querySelector('[data-bc-more-wrap]');
+    var descOut = root.querySelector('[data-bc-desc-out]');
+    var anchor = root.querySelector('[data-bc-anchor]');
+    var filter = null, limit = STEP;
+    function render() {
+      var match = items.filter(function (it) { return filter === 'all' || it.getAttribute('data-bc-group') === filter; });
+      items.forEach(function (it) { it.hidden = true; });
+      match.forEach(function (it, i) { it.hidden = i >= limit; });
+      if (wrap) wrap.hidden = match.length <= limit;
+    }
+    function select(id, scroll) {
+      filter = id; limit = STEP;
+      var desc = '';
+      cats.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-bc-cat') === id ? 'true' : 'false'); });
+      render();
+      if (scroll && anchor && anchor.getBoundingClientRect().top > window.innerHeight * 0.6) {
+        var top = anchor.getBoundingClientRect().top + window.pageYOffset - 120;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      }
+    }
+    cats.forEach(function (c) { c.addEventListener('click', function () { select(c.getAttribute('data-bc-cat'), true); c.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); }); });
+    if (more) more.addEventListener('click', function () { limit += STEP; render(); });
+    var first = cats.length ? cats[0].getAttribute('data-bc-cat') : 'all';
+    select(first, false);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "BRK Bandanas: catálogo",
+  "tag": "div",
+  "class": "section-brk-bandana-catalog",
+  "max_blocks": 20,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Chamada", "default": "Proteção UV50+" },
+    { "type": "text", "id": "title", "label": "Título", "default": "Bandanas Tubeneck" },
+    { "type": "text", "id": "subtitle", "label": "Subtítulo" },
+    { "type": "header", "content": "Faixa do kit" },
+    { "type": "text", "id": "kit_tag", "label": "Selo", "default": "Kit" },
+    { "type": "text", "id": "kit_title", "label": "Título", "info": "Vazio = sem faixa.", "default": "Leve 3 e economize" },
+    { "type": "text", "id": "kit_text", "label": "Texto" },
+    { "type": "number", "id": "kit_discount_cents", "label": "Desconto por item no kit (centavos)", "info": "Só exibe o preço por item no card (500 = R$5,00). Tem que bater com o desconto automático da Shopify. 0 = não mostra.", "default": 0 },
+    { "type": "text", "id": "unit_label", "label": "Texto do preço no kit", "info": "[preco] = preço menos o desconto.", "default": "[preco] cada no kit de 3" },
+    { "type": "header", "content": "Categorias e grade" },
+    { "type": "range", "id": "cat_columns", "label": "Cards de categoria por linha (desktop)", "min": 3, "max": 10, "step": 1, "default": 5 },
+    { "type": "collection", "id": "sort_collection", "label": "Ordenar como a coleção", "info": "Os produtos de cada categoria seguem a ordem dessa coleção (ex.: Tubenecks, ordenada por mais vendidos). Vazio = ordem do bloco." },
+    { "type": "range", "id": "products_to_show", "label": "Produtos visíveis", "info": "Quantos aparecem antes do Ver mais (e quantos ele abre).", "min": 4, "max": 60, "step": 4, "default": 12 },
+    { "type": "text", "id": "more_label", "label": "Texto do botão", "default": "Ver mais estampas" },
+    { "type": "range", "id": "columns_desktop", "label": "Colunas no desktop", "min": 3, "max": 6, "step": 1, "default": 4 },
+    { "type": "text", "id": "name_remove", "label": "Tirar do nome do produto", "info": "Separar por |", "default": "Bandana Tubeneck |Bandana Balaclava Tubeneck |Bandana Para Pescoço |Bandana Tubeneck |Brk |BRK |Máscara Face Funny " },
+    { "type": "text", "id": "name_cut", "label": "Cortar o nome a partir de", "info": "Separar por |", "default": " com Proteção| com UV50| Com Proteção| UV50| Realista" },
+    { "type": "select", "id": "media_ratio", "label": "Formato das fotos", "default": "4 / 5", "options": [ { "value": "1 / 1", "label": "Quadrado" }, { "value": "4 / 5", "label": "Retrato 4:5" } ] },
+    { "type": "select", "id": "media_fit", "label": "Encaixe da foto", "default": "cover", "options": [ { "value": "cover", "label": "Preencher (corta as bordas)" }, { "value": "contain", "label": "Inteira (pode sobrar fundo)" } ] },
+    { "type": "checkbox", "id": "hover_image", "label": "2ª foto ao passar o mouse", "default": true },
+    { "type": "text", "id": "badge_tag", "label": "Tag que mostra selo", "default": "badge-mais-vendidos" },
+    { "type": "text", "id": "badge_label", "label": "Texto do selo", "default": "Mais vendida" },
+    { "type": "header", "content": "Cores" },
+    { "type": "color", "id": "bg_color", "label": "Fundo", "default": "#ffffff" },
+    { "type": "color", "id": "media_bg", "label": "Fundo das fotos", "default": "#f4f4f4" },
+    { "type": "color", "id": "text_color", "label": "Texto", "default": "#111111" },
+    { "type": "color", "id": "accent_color", "label": "Destaque", "default": "#135ed1" },
+    { "type": "color", "id": "dark_color", "label": "Escuro (faixa e selo)", "default": "#0d1b2a" },
+    { "type": "header", "content": "Espaçamento" },
+    { "type": "range", "id": "padding_top", "label": "Topo", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "label": "Base", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 80 },
+    { "type": "range", "id": "padding_top_mobile", "label": "Topo (mobile)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 44 },
+    { "type": "range", "id": "padding_bottom_mobile", "label": "Base (mobile)", "min": 0, "max": 160, "step": 4, "unit": "px", "default": 56 }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Categoria",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Nome", "default": "Categoria" },
+        { "type": "image_picker", "id": "image", "label": "Capa", "info": "Vazio = 1ª foto do 1º produto." },
+        
+        { "type": "product_list", "id": "products", "label": "Estampas", "limit": 50 }
+      ]
+    }
+  ],
+  "presets": [ { "name": "BRK Bandanas: catálogo" } ]
+}
+{% endschema %}

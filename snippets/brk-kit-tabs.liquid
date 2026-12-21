@@ -9,6 +9,15 @@
 {%- liquid
   assign st = block.settings
   assign kit_collection = st.collection
+  if st.collection_prefix != blank
+    for c in product.collections
+      assign c_start = c.handle | slice: 0, st.collection_prefix.size
+      if c_start == st.collection_prefix
+        assign kit_collection = c
+        break
+      endif
+    endfor
+  endif
   assign default_slots = st.default_slots | default: 3
   assign max_slots = st.max_slots | default: 10
   if max_slots < default_slots
@@ -37,6 +46,7 @@
     data-money-format="{{ shop.money_format | escape }}"
     data-kit-discount="{{ st.kit_discount | default: 0 | times: 100 | round }}"
     data-kit-min="{{ st.kit_min | default: 1 }}"
+    data-kit-cap="{{ st.kit_cap | default: 0 | times: 100 | round }}"
     data-close-delay="900"
     data-unit-label="{{ st.unit_label | escape }}"
     data-save-label="{{ st.save_label | escape }}"
@@ -123,10 +133,16 @@
             {%- liquid
               assign short = p.title
               if st.name_remove != blank
-                assign short = short | remove: st.name_remove
+                assign rm_parts = st.name_remove | split: '|'
+                for rm in rm_parts
+                  assign short = short | remove: rm
+                endfor
               endif
               if st.name_cut != blank
-                assign short = short | split: st.name_cut | first
+                assign cut_parts = st.name_cut | split: '|'
+                for ct in cut_parts
+                  assign short = short | split: ct | first
+                endfor
               endif
               assign kit_image = p.featured_image
               if st.image_position > 1 and p.images.size >= st.image_position
