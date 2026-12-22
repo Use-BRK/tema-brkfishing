@@ -2065,6 +2065,12 @@
     ]
   },
   {
+    "name": "Parcelamento",
+    "settings": [
+      { "type": "text", "id": "no_installment_templates", "label": "Modelos de produto sem parcelamento", "info": "Separados por vírgula. Esconde o \"até 6x\" no produto e nos cards. Não muda o checkout.", "default": "tubeneck,face-funny" }
+    ]
+  },
+  {
     "name": "Promo no menu",
     "settings": [
       { "type": "paragraph", "content": "Item fixo no início do menu (desktop e mobile), sem precisar mexer na Navegação. Ex.: 12.12." },
