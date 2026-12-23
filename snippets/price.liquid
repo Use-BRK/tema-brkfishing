@@ -28,6 +28,15 @@
     assign compare_class = 'compare-price brk-pct-compare'
   endif
 
+  # Sem parcelamento: modelos de produto listados em Configurações do tema > Parcelamento
+  assign hide_installment = false
+  if product.template_suffix != blank and theme_st.no_installment_templates != blank
+    assign ni_list = theme_st.no_installment_templates | downcase | remove: ' ' | split: ','
+    if ni_list contains product.template_suffix
+      assign hide_installment = true
+    endif
+  endif
+
   assign money_price = price | money
   if theme_st.show_currency_code
     assign money_price = price | money_with_currency
@@ -74,7 +83,8 @@
       </span>
     </div>
   {%- endif -%}
-  {%- if inline_installment -%}
+  {%- if hide_installment -%}
+  {%- elsif inline_installment -%}
     <div class="installment-payment installment-payment--inline">ou 6x {{ price | divided_by: 6 | money_without_currency }}</div>
   {%- else -%}
     <div class="installment-payment"><p>em <strong style="margin:0;">até 6x de {{ price | divided_by:6 | money }}</strong> sem juros</p></div>
