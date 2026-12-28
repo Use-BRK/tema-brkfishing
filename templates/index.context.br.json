@@ -95,7 +95,7 @@
     },
     "brk_cards_1212": {
       "type": "brk-collection-cards",
-      "disabled": false,
+      "disabled": true,
       "settings": {
         "paragraph-1a84b6bbcf6d8b30502360ca0ab7b195": null,
         "anchor": "natal",
@@ -1312,7 +1312,7 @@
         "slider_item_tMEw9": {
           "type": "slider_item",
           "name": "Especial de Natal",
-          "disabled": false,
+          "disabled": true,
           "settings": {
             "header-57a3dc0170fbbc7625ddb5d44567203f": null,
             "image": "shopify://shop_images/natal-10off-fishing-desktop.jpg",

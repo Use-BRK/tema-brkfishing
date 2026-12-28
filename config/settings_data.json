@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "pct_enable": true,
+    "pct_enable": false,
     "pct_percent": 10,
     "pct_collections": [
       "camisas-master",
@@ -21,7 +21,7 @@
     ],
     "pct_exclude": [],
     "pct_exclude_types": "Kit",
-    "promo_menu_enable": true,
+    "promo_menu_enable": false,
     "promo_menu_text": "🎁 Especial de Natal",
     "promo_menu_link": "/pages/especial-de-natal",
     "promo_menu_label": "10% OFF",
@@ -84,7 +84,7 @@
     "show_message_when_remove": false,
     "action_after_add_cart": "open_drawer",
     "show_on_minicart_cart_page": false,
-    "free_shipping_minimum": "199",
+    "free_shipping_minimum": "0",
     "show_duration_on_minicart_cart_page": false,
     "enable_cart_note": false,
     "enable_discount_code": false,
