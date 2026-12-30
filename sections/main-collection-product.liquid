@@ -287,6 +287,13 @@
             {%- render 'filter-current', class: 'mb-30' -%}
           {% endif %}
 
+          {%- if section_st.card_kit_label != blank or section_st.card_ready_label != blank -%}
+            <style>
+              .brk-card-kit { margin-top: 6px; font-size: 13px; line-height: 1.35; font-weight: 600; text-align: center; color: #0d1b2a; }
+              .brk-card-ready { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 6px; font-size: 12px; line-height: 1.35; font-weight: 500; color: #1d7a3f; }
+              @media (max-width: 749px) { .brk-card-kit { font-size: 12px; } .brk-card-ready { font-size: 11px; } }
+            </style>
+          {%- endif -%}
           <div
             class="product-grid-container relative"
           >
@@ -472,7 +479,11 @@
                             show_wishlist: false,
                             show_compare: section_st.show_compare,
                             show_quick_view: section_st.show_quick_view,
-                            show_add_cart: section_st.show_add_cart
+                            show_add_cart: section_st.show_add_cart,
+                            card_name_remove: section_st.card_name_remove,
+                            card_name_cut: section_st.card_name_cut,
+                            card_kit_label: section_st.card_kit_label,
+                            card_ready_label: section_st.card_ready_label
                           %}
                         {%- else -%}
                           {% render 'product-item',
@@ -498,7 +509,11 @@
                             show_wishlist: false,
                             show_compare: section_st.show_compare,
                             show_quick_view: section_st.show_quick_view,
-                            show_add_cart: section_st.show_add_cart
+                            show_add_cart: section_st.show_add_cart,
+                            card_name_remove: section_st.card_name_remove,
+                            card_name_cut: section_st.card_name_cut,
+                            card_kit_label: section_st.card_kit_label,
+                            card_ready_label: section_st.card_ready_label
                           %}
                         {% endif %}
                       </div>
@@ -830,6 +845,14 @@
       "label": "t:sections.collections-list-page.settings.pagination.button_show_more",
       "default": "Show more"
     },
+    {
+      "type": "header",
+      "content": "Card do produto"
+    },
+    { "type": "text", "id": "card_name_remove", "label": "Tirar do nome", "info": "Encurta o nome só nesta página. Vários: separar por |" },
+    { "type": "text", "id": "card_name_cut", "label": "Cortar o nome a partir de", "info": "Vários: separar por |" },
+    { "type": "text", "id": "card_kit_label", "label": "Texto abaixo do preço", "info": "Ex.: R$29,90 cada no kit de 3. Tem que bater com o desconto da Shopify." },
+    { "type": "text", "id": "card_ready_label", "label": "Aviso de Envio Imediato", "info": "Aparece quando o grupo do produto (BRK Apps) tem uma versão com a tag prazo_imediato em estoque." },
     {
       "type": "header",
       "content": "t:sections.collection-main.settings.header.promotion"

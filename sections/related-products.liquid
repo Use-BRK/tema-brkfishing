@@ -86,11 +86,17 @@
       {% endif %}
       style="{{ col_style | strip | strip_newlines }}"
       class="products-grid__items flex flex-cols{% if column_gap < 31 %} row-gap-20 row-gap-md-30{% endif %} flex-wrap {% if section_st.items_per_row_mobile > 1 and section_st.items_per_row_mobile < 2 %} grid_scroll{% endif %}"
-      data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit={{ items_to_show }}"
+      data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit={% if section_st.hide_tag != blank %}10{% else %}{{ items_to_show }}{% endif %}"
       data-arrow-centerimage="1"
     >
       {% if recommendations.performed and recommendations.products_count > 0 %}
+        {%- assign shown = 0 -%}
         {% for recommendation in recommendations.products %}
+          {%- if section_st.hide_tag != blank -%}
+            {%- if recommendation.tags contains section_st.hide_tag -%}{%- continue -%}{%- endif -%}
+            {%- if shown >= items_to_show -%}{%- break -%}{%- endif -%}
+          {%- endif -%}
+          {%- assign shown = shown | plus: 1 -%}
           {% render 'product-item',
             card_product: recommendation,
             section_id: section.id,
@@ -119,6 +125,12 @@
   "name": "t:sections.related-products.name",
   "tag": "section",
   "settings": [
+    {
+      "type": "text",
+      "id": "hide_tag",
+      "label": "Esconder produtos com a tag",
+      "info": "Ex.: prazo_imediato, para não repetir a versão Envio Imediato."
+    },
     {
       "type": "select",
       "id": "section_width",

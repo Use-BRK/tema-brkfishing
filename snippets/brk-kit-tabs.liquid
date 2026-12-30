@@ -24,6 +24,14 @@
     assign max_slots = default_slots
   endif
   assign start_tab = st.start_tab | default: 'single'
+  comment
+    split_full: numa página de Envio Imediato (SKU _FULL) a vitrine só mostra _FULL; nas demais, só produção.
+    Assim a mesma estampa não aparece duas vezes e o kit sai inteiro com o mesmo prazo.
+  endcomment
+  assign page_is_full = false
+  if product.selected_or_first_available_variant.sku contains '_FULL'
+    assign page_is_full = true
+  endif
 -%}
 {%- if kit_collection != blank and kit_collection.products_count > 0 -%}
   {{ 'brk-kit-tabs.css' | asset_url | stylesheet_tag }}
@@ -128,7 +136,22 @@
         [
           {%- assign kit_count = 0 -%}
           {%- for p in kit_collection.products limit: 50 -%}
-            {%- assign v = p.selected_or_first_available_variant -%}
+            {%- liquid
+              assign v = p.selected_or_first_available_variant
+              if st.split_full
+                assign v = nil
+                for pv in p.variants
+                  assign pv_full = false
+                  if pv.sku contains '_FULL'
+                    assign pv_full = true
+                  endif
+                  if pv.available and pv_full == page_is_full
+                    assign v = pv
+                    break
+                  endif
+                endfor
+              endif
+            -%}
             {%- unless v.available -%}{%- continue -%}{%- endunless -%}
             {%- liquid
               assign short = p.title

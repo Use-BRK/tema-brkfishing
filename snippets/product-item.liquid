@@ -554,7 +554,22 @@
               href="{{ card_product.url }}"
             {% endif %}
           >
-            {{- card_product.title -}}
+            {%- liquid
+              assign card_title = card_product.title
+              if card_name_remove != blank
+                assign cn_parts = card_name_remove | split: '|'
+                for cn in cn_parts
+                  assign card_title = card_title | remove: cn
+                endfor
+              endif
+              if card_name_cut != blank
+                assign cc_parts = card_name_cut | split: '|'
+                for cc in cc_parts
+                  assign card_title = card_title | split: cc | first
+                endfor
+              endif
+            -%}
+            {{- card_title | strip -}}
           </a>
         {% endif %}
         {% comment %} Product item rating {% endcomment %}
@@ -583,6 +598,26 @@
             >
               {%- render 'price', scope: 'item', product: card_product, show_badges: false, class: priceclass -%}
             </div>
+            {%- if card_kit_label != blank and card_product.available -%}
+              <div class="brk-card-kit">{{ card_kit_label }}</div>
+            {%- endif -%}
+            {%- if card_ready_label != blank -%}
+              {%- liquid
+                assign card_ready = false
+                for gp in card_product.metafields.brk_groups.product_group.value
+                  if gp.id != card_product.id and gp.available and gp.tags contains 'prazo_imediato'
+                    assign card_ready = true
+                    break
+                  endif
+                endfor
+              -%}
+              {%- if card_ready -%}
+                <div class="brk-card-ready">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+                  {{- card_ready_label -}}
+                </div>
+              {%- endif -%}
+            {%- endif -%}
           {% endif %}
         {% endif %}
         {% comment %} Product item color swatches {% endcomment %}

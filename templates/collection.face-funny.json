@@ -1,0 +1,156 @@
+{
+  "sections": {
+    "hero": {
+      "type": "brk-bandana-catalog",
+      "settings": {
+        "eyebrow": "Proteção UV50+",
+        "title": "Máscaras Face Funny",
+        "subtitle": "Escolha a sua cara nova: estampa realista, engraçada e com proteção de verdade contra o sol.",
+        "kit_tag": "Kit",
+        "kit_title": "Leve 3 e pague R$29,90 cada",
+        "kit_text": "Misture as estampas que quiser",
+        "kit_discount_cents": 0,
+        "unit_label": "",
+        "layout": "links",
+        "padding_top": 56,
+        "padding_bottom": 8,
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 4
+      }
+    },
+    "main": {
+      "type": "main-collection-product",
+      "blocks": {
+        "categories_LYDr6p": {
+          "type": "categories",
+          "disabled": true,
+          "settings": {
+            "title": "Products Category",
+            "menu": ""
+          }
+        },
+        "filter_giBtHK": {
+          "type": "filter",
+          "settings": {
+            "filter_hidden_list": ""
+          }
+        },
+        "popular_product_Xwjqcf": {
+          "type": "popular_product",
+          "disabled": true,
+          "settings": {
+            "title": "Featured product",
+            "collection": "shorts",
+            "items_to_show": 3
+          }
+        },
+        "image_banner_UUJxtT": {
+          "type": "image_banner",
+          "settings": {
+            "url": "shopify://collections",
+            "open_link": true
+          }
+        }
+      },
+      "block_order": [
+        "categories_LYDr6p",
+        "filter_giBtHK",
+        "popular_product_Xwjqcf",
+        "image_banner_UUJxtT"
+      ],
+      "custom_css": [
+        ".filter-price input {padding: 1rem 2rem 1rem 3.5rem;}"
+      ],
+      "settings": {
+        "section_width": "stretch_width",
+        "enable_filtering": false,
+        "show_filter_counts": true,
+        "enable_size_pills": false,
+        "size_filter_label": "Tamanho",
+        "default_filter": "first_open",
+        "filter_layout": "vertical",
+        "vertical_posion": "left",
+        "number_products_per_page": false,
+        "sorting": false,
+        "grid_list": false,
+        "items_to_show": 24,
+        "items_per_row": 5,
+        "column_gap": 30,
+        "show_wishlist": false,
+        "show_compare": false,
+        "show_quick_view": false,
+        "show_add_cart": true,
+        "pagination": "load_more_button",
+        "button_show_more": "Ver mais",
+        "promotion_link": "shopify://collections/best-seller",
+        "promotion_postion": 6,
+        "items_per_row_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 40,
+        "card_name_remove": "Máscara Face Funny ",
+        "card_name_cut": " Preta com",
+        "card_kit_label": "R$29,90 cada no kit de 3",
+        "card_ready_label": "Envio imediato disponível"
+      }
+    },
+    "intro": {
+      "type": "brk-summer-intro",
+      "settings": {
+        "image": "shopify://shop_images/T680_4_grade_ef742822-a2a9-463a-a71e-8ba95e04c2ff.jpg",
+        "image_side": "left",
+        "label": "",
+        "eyebrow": "Por que Face Funny",
+        "title": "Feita pra longas jornadas no sol",
+        "text": "<p>Tecido liga light leve, frio e respirável, que não incomoda mesmo depois de horas de exposição.</p>",
+        "btn_label": "",
+        "btn_link": "",
+        "image_full": true
+      },
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "sun",
+            "title": "Proteção solar UV50+",
+            "text": "<p>Protege rosto, cabeça e pescoço dos raios UV.</p>"
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "wind",
+            "title": "Proteção contra vento e poeira",
+            "text": "<p>Ideal pra pesca, trilha, moto e esportes ao ar livre.</p>"
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "feather",
+            "title": "Elastano ajustável",
+            "text": "<p>92% poliéster e 8% elastano: veste bem e se ajusta ao rosto.</p>"
+          }
+        },
+        "b4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "shield",
+            "title": "Conforto térmico",
+            "text": "<p>Leve, fria e respirável pra usar o dia inteiro.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "main",
+    "intro"
+  ]
+}
